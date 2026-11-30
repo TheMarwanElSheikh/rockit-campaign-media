@@ -1,0 +1,73 @@
+{
+ "issue": "003",
+ "revision": 1,
+ "publish_at": "2026-11-30T10:00:00[Africa/Cairo]",
+ "note": "Sunday staging did not run (the scheduled task fired while the runner's worker was down). Staged on Monday 30 Nov after the owner said 'Go'; the website post was published directly at 13:47Z. Images are hosted on Wix (static.wixstatic.com) because jsDelivr now refuses part of this repository (package over its 50 MB limit).",
+ "wix_site_id": "0e184a47-8d16-405a-9018-42d1181fadd1",
+ "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_63d0b19331ad4f6a8929cce8453de4c2.pdf",
+ "steps": [
+  {
+   "n": 1,
+   "channel": "website",
+   "action": "published",
+   "post_id": "6b6df397-4ac9-44b7-beaf-3a0bbf14d92e",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-003-med-rates",
+   "firstPublishedDate": "2026-11-30T13:47:08Z"
+  },
+  {
+   "n": 2,
+   "channel": "facebook",
+   "connector": "facebook_organic",
+   "account": "102089469414840",
+   "action": "create_photo_post",
+   "params": {
+    "image_url": "https://static.wixstatic.com/media/949f2c_a59a370647be47adada1b9c07630d70c~mv2.jpg",
+    "caption": "The Rockit Manifest · Voyage 003 · Full edition\n\nThe Med pays more. Again.\n\n✓ Asia–Med rose again: Drewry Shanghai–Genoa +8% to $4,802/40ft while the global index fell 3%\n✓ December steps: MSC's East Med tariff goes to $7,500/40ft from 15 Dec; Maersk's Med surcharge to $2,000 from 14 Dec\n✓ Suez: $593m of revenue on 1–24 Nov, up 101% year on year\n✓ Red Sea: the Houthis named Jeddah as a target on 29 Nov\n✓ Egypt: Damietta and Abu Qir join the EU's carbon list for transshipment ports from 10 Dec (reported)\n\n16 pages, every figure sourced. Read it online or download the PDF:\nhttps://www.rockit-transport.com/post/rockit-manifest-003-med-rates"
+   }
+  },
+  {
+   "n": 3,
+   "channel": "instagram",
+   "connector": "instagram",
+   "account": "17841456872839570",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://static.wixstatic.com/media/949f2c_a59a370647be47adada1b9c07630d70c~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_f219e72e83434a10bb4b79997dea3981~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_4ffebb919cba4a738262e132d4e91b64~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_6f1d9b9999194640add7f65418220cdd~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_5c93ef0320f04fed9e771f0295afd122~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_4dace2ef1c374596a5c3b96c641cf058~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_e87cfb5ae4814837b7810eac0464b70d~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_d4b6015ab48f47d9a7fbd944907b10ac~mv2.jpg"
+    ],
+    "caption": "The Rockit Manifest · Voyage 003 · Full edition\nSwipe for the edition →\n\n1 · The Med pays more. Again.\n2 · The briefing: the week in 60 seconds\n3 · Ocean freight: Asia–Med up again, and December tariffs\n4 · Suez, Red Sea & Hormuz: canal revenue doubles\n5 · Air cargo: October data and a new Cairo freighter\n6 · Geopolitics & trade policy: new US tariffs\n7 · The Egypt desk: EU carbon list, Suez, the pound\n8 · The toolkit: beat the mid-December step-up\n\n16 pages, every figure sourced. The full edition is on rockit-transport.com (link in bio).\n\nMeans what it says.\n\n#RockitManifest #FreightForwarding #Logistics #Egypt #SuezCanal #RedSea #Shipping #Cairo #Alexandria"
+   }
+  },
+  {
+   "n": 4,
+   "channel": "google_business",
+   "connector": "google_my_business",
+   "account": "locations/16077331135089168616",
+   "action": "create_local_post",
+   "params": {
+    "summary": "The Rockit Manifest, Voyage 003: Asia–Med freight rose again while the global index fell, carriers filed $7,500 a box for late December, and Suez revenue doubled. 16 pages on ocean and air freight, trade policy and the Egypt desk, every figure sourced.",
+    "photo_url": "https://static.wixstatic.com/media/949f2c_9d1ad23232e0467e8d874a433d1264f5~mv2.jpg",
+    "cta_type": "LEARN_MORE",
+    "cta_url": "https://www.rockit-transport.com/post/rockit-manifest-003-med-rates"
+   }
+  }
+ ],
+ "linkedin": "No ordinary LinkedIn image post (owner, 23 Nov 2026). The edition goes out as the LinkedIn newsletter edition from the owner's Mac session, from linkedin/REQUEST.md.",
+ "email": {
+  "wix_campaign_id": "3c810738-3880-4df5-a539-fed33b269136",
+  "status": "DRAFT — not sent (owner sends manually)"
+ },
+ "rules": [
+  "Step 1 must be live before 2-4.",
+  "Check each channel's last 3 days before posting; skip a channel that already carries this issue.",
+  "A 4xx on any step: do not retry with altered content; report it.",
+  "Do not send the email campaign."
+ ]
+}
