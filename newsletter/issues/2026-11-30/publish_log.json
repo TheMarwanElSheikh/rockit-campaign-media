@@ -1,0 +1,57 @@
+{
+ "issue": "003",
+ "released": "2026-11-30 ~15:47–15:55 Cairo (late: Sunday staging did not run; staged and released on Monday after the owner said 'Go')",
+ "checks": {
+  "logo_gate": "passed: PDF cover and footers use the vector rockit-logo.svg on white/paper; web cover, carousel slides and email header/footer use the owner's rockit-logo on white (the Wix-hosted email logo is pixel-identical to issues/2026-11-30/edition/logo.png); no dark panel behind the logo",
+  "hold": "none received; owner said 'Go'",
+  "duplicates": "Facebook, Instagram and Google Business had no posts dated 27–30 Nov before posting (Windsor get_data)",
+  "media": "18 Wix media files (PDF, cover, 7 charts, timeline, 8 slides) read operationStatus READY and returned HTTP 200 on static.wixstatic.com / usrfiles.com before posting"
+ },
+ "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_63d0b19331ad4f6a8929cce8453de4c2.pdf",
+ "results": [
+  {
+   "channel": "website",
+   "status": "published",
+   "post_id": "6b6df397-4ac9-44b7-beaf-3a0bbf14d92e",
+   "firstPublishedDate": "2026-11-30T13:47:08Z",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-003-med-rates",
+   "category": "The Rockit Manifest",
+   "nodes": 223,
+   "images": 8,
+   "site_check": "Chromium render 13:48Z: newsletter page shows Voyage 003, 30 Nov and 'The Med pays more. Again.' in 'New this week', 'This week's issue' and first in the archive, on desktop (1366px), phone (iPhone 13) and Arabic (/ar). Post renders with all 8 edition images. Only broken image: the blog writer avatar (member profile photo, 0x0) on the post and the page, which is a profile setting, not part of the edition."
+  },
+  {
+   "channel": "facebook",
+   "status": "published",
+   "post_id": "102089469414840_1137766282513154",
+   "created": "2026-11-30T13:53:09Z",
+   "url": "https://www.facebook.com/102089469414840_1137766282513154"
+  },
+  {
+   "channel": "instagram",
+   "status": "published (8-slide carousel)",
+   "media_id": "18017162055003638",
+   "timestamp": "2026-11-30T13:54:46Z",
+   "url": "https://www.instagram.com/p/DgXjymtimzB/",
+   "note": "the Windsor call timed out after 60 s; the channel was checked before any retry and showed the post once, so no retry was made"
+  },
+  {
+   "channel": "google_business",
+   "status": "submitted (PROCESSING)",
+   "post_name": "accounts/114923165479306105082/locations/16077331135089168616/localPosts/8881691305783399813"
+  },
+  {
+   "channel": "linkedin",
+   "status": "no ordinary image post (owner, 23 Nov 2026)"
+  },
+  {
+   "channel": "linkedin_newsletter",
+   "status": "pending: linkedin/REQUEST.md and article_body.html pushed (all URLs HTTP 200); to be published by the owner's Mac session 'Marketing — LinkedIn campaign (fork)', which must be open in the Claude app on the Mac. Its 11:00 slot ran before the files existed."
+  },
+  {
+   "channel": "email",
+   "status": "draft, not sent (owner sends manually)",
+   "wix_campaign_id": "3c810738-3880-4df5-a539-fed33b269136"
+  }
+ ]
+}
