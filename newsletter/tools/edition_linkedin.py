@@ -18,6 +18,8 @@ def e(s):
 
 
 def md(s):
+    s = re.sub(r"\s*\((?:see )?pages? \d+(?:–\d+)?\)", "", s)   # print page references mean nothing in the article
+    s = re.sub(r" on page \d+", "", s)
     s = e(s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
