@@ -193,6 +193,8 @@ class Web:
         n.append(P_(T_(f'Numbers in brackets point to this list, the same numbering as the PDF. We read every page between {ed["meta"].get("read_window", "the dates shown")}.', italic=True)))
         n.append({"type": "ORDERED_LIST", "nodes": [{"type": "LIST_ITEM", "nodes": [P_(T_(f'{self.src[i]["name"]}, ', bold=False), T_(self.src[i]["title"], link=self.src[i]["url"]), T_(f', {self.src[i]["date"]}'))]} for i in self.order], "orderedListData": {"indentation": 0}})
         n.append(P_(T_(plain(ed["disclaimer"]), italic=True)))
+        # the header counts sources actually cited (the PDF's numbered list), not every source defined
+        n[0]["nodes"][0]["textData"]["text"] = n[0]["nodes"][0]["textData"]["text"].replace(f'{len(ed["sources"])} sources', f'{len(self.order)} sources')
         return {"nodes": n}
 
 
