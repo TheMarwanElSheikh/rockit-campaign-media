@@ -18,6 +18,8 @@ from build_issue import T_, P_, H_, UL  # noqa: E402  (same Ricos node helpers a
 
 
 def plain(s):
+    s = re.sub(r"\s*\((?:see )?pages? \d+(?:–\d+)?\)", "", s)   # print page references mean nothing on the web
+    s = re.sub(r" on page \d+", "", s)
     s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
     s = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", r"\1", s)
     return html.unescape(re.sub(r"<[^>]+>", "", s))
@@ -25,6 +27,8 @@ def plain(s):
 
 def rich(s):
     """**bold** and *italic* to Ricos text nodes."""
+    s = re.sub(r"\s*\((?:see )?pages? \d+(?:–\d+)?\)", "", s)
+    s = re.sub(r" on page \d+", "", s)
     out = []
     for part in re.split(r"(\*\*.+?\*\*|(?<!\*)\*(?!\*).+?(?<!\*)\*(?!\*))", s):
         if not part:
@@ -149,7 +153,7 @@ class Web:
         elif k == "html":
             h = b["html"]
             if 'id="tlg"' in h:
-                self.image("timeline", "Timeline of key dates from 16 November 2026 to 10 January 2027")
+                self.image("timeline", "Timeline of key dates from this issue")
             elif "<table" in h:
                 rows = re.findall(r"<tr><td[^>]*><b>(.*?)</b></td><td[^>]*>(.*?)</td><td[^>]*>(.*?)</td></tr>", h, re.S)
                 self.nodes.append(UL([[T_(plain(a) + ": ", bold=True), T_(plain(c) + " "), T_("Ask: " + plain(d), italic=True)] for a, c, d in rows]))
