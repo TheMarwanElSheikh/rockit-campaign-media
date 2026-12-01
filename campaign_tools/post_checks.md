@@ -14,3 +14,14 @@ also refuses force_refresh, so it reads the cached copy).
 | LinkedIn (18956661) | found once | urn:li:share:7530655227470008320 (Windsor date 2026-11-26) |
 
 Nothing missing, nothing doubled.
+
+## Tue 1 Dec 2026 · "ETA: next week"
+Checked 1 Dec 2026 10:21 Cairo.
+
+| Channel | Result | Post |
+|---|---|---|
+| Facebook (102089469414840) | found once | 102089469414840_1125810077042108, 2026-12-01T08:00:07Z |
+| Instagram (17841456872839570) | found once | 18082844789404836, https://www.instagram.com/p/DgZgCDGngvm/, 2026-12-01T08:00:14Z |
+| LinkedIn (18956661) | found once | urn:li:share:7530655291697332224 (Windsor date 2026-12-01) |
+
+Nothing missing, nothing doubled.
