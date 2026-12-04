@@ -1,0 +1,6 @@
+html body header[data-rms] [id$=_r_comp-mx3dqxki]{justify-self:start!important;margin:0!important;margin-inline-start:var(--rms-x,0px)!important;width:var(--rms-w,42px)!important;min-width:0!important}
+html body header[data-rms] [id$=_r_comp-mx3dqxki] button{width:100%!important;min-width:0!important;padding-left:0!important;padding-right:0!important;justify-content:center!important}
+html body header[data-rms] [id$=_r_comp-mb5540mw]{translate:var(--rms-nav,0px) 0}
+html body header[data-rms-hide] [id$=_r_comp-mx3dqxki]{visibility:hidden!important}
+html:not(.rms-ready) body header [id$=_r_comp-mx3dqxki]{visibility:hidden;animation:rmsShow 0s linear 3s forwards}
+@keyframes rmsShow{to{visibility:visible}}
