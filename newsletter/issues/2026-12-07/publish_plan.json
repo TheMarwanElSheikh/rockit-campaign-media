@@ -1,0 +1,75 @@
+{
+ "issue": "004",
+ "revision": 1,
+ "publish_at": "2026-12-07T10:00:00[Africa/Cairo]",
+ "note": "Staged Sunday 6 Dec in the main session. The website post is scheduled natively in Wix for 08:00Z; steps 2-4 run after it is live. Images are hosted on Wix (static.wixstatic.com); every file was checked READY, HTTP 200 and byte-identical to the repo.",
+ "wix_site_id": "0e184a47-8d16-405a-9018-42d1181fadd1",
+ "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_61657d733d744556908def7ee3e3e66b.pdf",
+ "steps": [
+  {
+   "n": 1,
+   "channel": "website",
+   "action": "scheduled (Wix native)",
+   "post_id": "1f5e1cfb-12d5-437d-ab80-c0fa25918384",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-004-med-jumps",
+   "scheduledPublishDate": "2026-12-07T08:00:00Z",
+   "verify": "GET /blog/v3/posts/{id}: firstPublishedDate present; only if absent after 08:05Z, POST /blog/v3/draft-posts/{id}/publish"
+  },
+  {
+   "n": 2,
+   "channel": "facebook",
+   "connector": "facebook_organic",
+   "account": "102089469414840",
+   "action": "create_photo_post",
+   "params": {
+    "image_url": "https://static.wixstatic.com/media/949f2c_3f6cbfffa938442c80ed6357307c07fc~mv2.jpg",
+    "caption": "The Rockit Manifest · Voyage 004 · Full edition\n\nThe Med jumps 16%.\n\n✓ Asia–Med: Drewry Shanghai–Genoa +16% to $5,577/40ft on 3 Dec; Xeneta's Far East–Med average $6,048\n✓ December steps: Maersk's Med surcharge goes to $2,000/40ft from 14 Dec; MSC's East Med tariff to $7,500 from 15 Dec\n✓ Suez: $780m of revenue in November, up 105% on a year earlier\n✓ Red Sea: the Houthis say they attacked Jeddah port on 29 Nov; Saudi Arabia has not confirmed it\n✓ Egypt: from 10 Dec, Damietta and Abu Qir relays carry EU carbon for the whole voyage (reported)\n\n16 pages, every figure sourced. Read it online or download the PDF:\nhttps://www.rockit-transport.com/post/rockit-manifest-004-med-jumps"
+   }
+  },
+  {
+   "n": 3,
+   "channel": "instagram",
+   "connector": "instagram",
+   "account": "17841456872839570",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://static.wixstatic.com/media/949f2c_3f6cbfffa938442c80ed6357307c07fc~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_d237773bd53c47a890d41dbc4f7ba2f0~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_35695c0b9a1a4f1bb43fbeef1a1ad38e~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_a3a834a1c9834343afd7680633110cc1~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_22ea418d2db94c53b410f1f5cc9f3989~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_03143c7b2a0f48d592e49301511c9a77~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_d94576f081f4421b86878e60b2e32c54~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_79e6be514c23449eb351f8f7cb2cd572~mv2.jpg"
+    ],
+    "caption": "The Rockit Manifest · Voyage 004 · Full edition\nSwipe for the edition →\n\n1 · The Med jumps 16%.\n2 · The briefing: the week in 60 seconds\n3 · Ocean freight: December's increases stuck\n4 · Suez, Red Sea & Hormuz: a $780m November\n5 · Air cargo: rates at the year's highs as demand cools\n6 · Geopolitics & trade policy: the January cliff\n7 · The Egypt desk: EU carbon on Damietta relays from 10 Dec\n8 · The toolkit: the EU carbon line, explained\n\n16 pages, every figure sourced. The full edition is on rockit-transport.com (link in bio).\n\nMeans what it says.\n\n#RockitManifest #FreightForwarding #Logistics #Egypt #SuezCanal #RedSea #Shipping #Cairo #Alexandria"
+   }
+  },
+  {
+   "n": 4,
+   "channel": "google_business",
+   "connector": "google_my_business",
+   "account": "locations/16077331135089168616",
+   "action": "create_local_post",
+   "params": {
+    "summary": "The Rockit Manifest, Voyage 004: Asia–Med freight jumped 16% as December's increases stuck, Suez revenue doubled in November, and from 10 December Damietta and Abu Qir relays carry EU carbon (reported). 16 pages on ocean and air freight, trade policy and the Egypt desk, every figure sourced.",
+    "photo_url": "https://static.wixstatic.com/media/949f2c_a7a9473ae2e047d49e3ea7b17d0a01ce~mv2.jpg",
+    "cta_type": "LEARN_MORE",
+    "cta_url": "https://www.rockit-transport.com/post/rockit-manifest-004-med-jumps"
+   }
+  }
+ ],
+ "linkedin": "No ordinary LinkedIn image post (owner, 23 Nov 2026). The edition goes out as the LinkedIn newsletter edition from the owner's Mac session, from linkedin/REQUEST.md.",
+ "email": {
+  "wix_campaign_id": "ecc068f4-4f30-48da-bb3b-6c61dc054e15",
+  "status": "DRAFT — not sent (owner sends manually)"
+ },
+ "rules": [
+  "Step 1 must be live before 2-4.",
+  "Check each channel's last 3 days before posting; skip a channel that already carries Voyage 004.",
+  "A 4xx on any step: do not retry with altered content; report it.",
+  "A timeout: check the channel for the post before any retry.",
+  "Do not send the email campaign."
+ ]
+}
