@@ -3,15 +3,51 @@
  "staged": "2026-12-06 (Sunday), main session",
  "checks": {
   "logo_gate": "passed: PDF cover, back page and footers use the vector rockit-logo.svg on light paper; web cover, carousel slides and email header/footer use the owner's rockit-logo on white (the Wix-hosted email logo is byte-identical to edition/logo.png); no dark panel behind the logo",
-  "media": "21 Wix media files (PDF r2, cover, 8 charts, timeline, 8 slides incl. slide_02 r2) READY, HTTP 200 and byte-identical to the repository files"
+  "media": "21 Wix media files (PDF r2, cover, 8 charts, timeline, 8 slides incl. slide_02 r2) READY, HTTP 200 and byte-identical to the repository files",
+  "duplicates": "Facebook, Instagram and Google Business had no posts dated 5–7 Dec before posting (Windsor get_data); Wix had one Voyage 004 post and one 004 email draft only"
  },
  "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_61657d733d744556908def7ee3e3e66b.pdf",
  "results": [
-  {"channel": "website", "status": "SCHEDULED (read back)", "post_id": "1f5e1cfb-12d5-437d-ab80-c0fa25918384", "scheduledPublishDate": "2026-12-07T08:00:00Z", "url": "https://www.rockit-transport.com/post/rockit-manifest-004-med-jumps", "category": "The Rockit Manifest", "nodes": 228, "images": 9},
-  {"channel": "email", "status": "draft, not sent (owner sends manually)", "wix_campaign_id": "ecc068f4-4f30-48da-bb3b-6c61dc054e15"},
-  {"channel": "facebook", "status": "pending (Monday, after the website post is live)"},
-  {"channel": "instagram", "status": "pending (Monday, after the website post is live)"},
-  {"channel": "google_business", "status": "pending (Monday, after the website post is live)"},
-  {"channel": "linkedin_newsletter", "status": "pending (Mac session, Monday 11:00, from linkedin/REQUEST.md)"}
- ]
+  {
+   "channel": "website",
+   "status": "published (native schedule)",
+   "post_id": "1f5e1cfb-12d5-437d-ab80-c0fa25918384",
+   "firstPublishedDate": "2026-12-07T08:00:08.544Z",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-004-med-jumps",
+   "site_check": "Chromium 08:03Z: newsletter page shows Voyage 004, December 7, 2026 and 'The Med Jumps 16%.' in 'New this week' on desktop (1366px), phone (iPhone 13) and Arabic (/ar). Only broken image: the blog writer avatar (member profile photo), as last week."
+  },
+  {
+   "channel": "facebook",
+   "status": "published",
+   "post_id": "102089469414840_1145085481781234",
+   "url": "https://www.facebook.com/102089469414840_1145085481781234"
+  },
+  {
+   "channel": "instagram",
+   "status": "published (8-slide carousel)",
+   "media_id": "17921873382547301",
+   "timestamp": "2026-12-07T08:02:27Z",
+   "url": "https://www.instagram.com/p/Dgo9B9-lJp8/",
+   "note": "the Windsor call timed out after 60 s; the channel was read before any retry and showed the post once, so no retry was made"
+  },
+  {
+   "channel": "google_business",
+   "status": "submitted (PROCESSING)",
+   "post_name": "accounts/114923165479306105082/locations/16077331135089168616/localPosts/2542676528590864191"
+  },
+  {
+   "channel": "linkedin",
+   "status": "no ordinary image post (owner, 23 Nov 2026)"
+  },
+  {
+   "channel": "linkedin_newsletter",
+   "status": "handed to the Mac session 'Marketing — LinkedIn campaign (fork)' (session_01NsrmibBJHfjLX8Sq4Ft9Dy) at about 10:08 Cairo; its scheduled 11:00 task still targets the archived 'Marketing — hub' session (could not be disabled from here)"
+  },
+  {
+   "channel": "email",
+   "status": "draft, not sent (owner sends manually)",
+   "wix_campaign_id": "ecc068f4-4f30-48da-bb3b-6c61dc054e15"
+  }
+ ],
+ "released": "2026-12-07 10:00 Cairo (website, native schedule); social posts 10:01–10:02 Cairo from the main session"
 }
