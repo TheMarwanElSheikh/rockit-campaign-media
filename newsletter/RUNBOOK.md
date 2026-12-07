@@ -151,7 +151,7 @@ image post is NOT a substitute. The edition is published through a logged-in Lin
 1. After the website post is live, check that EVERY imported Wix media file reads `operationStatus: READY`
    and returns HTTP 200 (charts 2 and 6 of Voyage 002 failed silently). Re-import any that failed.
 2. Build `issues/<date>/linkedin/article_body.html` (clean HTML of the web edition) and push it.
-3. `send_message` to the session "Marketing — LinkedIn campaign (fork)" (session_01Nsrmiaf3NnkWS7TafJe8K2) with:
+3. `send_message` to the session "Marketing — LinkedIn campaign (fork)" (session_01NsrmibBJHfjLX8Sq4Ft9Dy since 7 Dec 2026; scheduled task trig_01ERVZnPuZYdZ3zAB6kef7G3 fires into it every Monday 10:52 Cairo) with:
    title, PDF URL on rockit-transport.com/_files/ugd/…, website post URL, article_body.html URL, cover and chart
    media ids on static.wixstatic.com, and the intro text. Its method is in `newsletter/README.md` on the owner's SSD.
 4. That session runs only while it is open in the Claude app on the Mac: tell the owner to open it, and to type
