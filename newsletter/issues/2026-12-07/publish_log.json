@@ -41,7 +41,11 @@
   },
   {
    "channel": "linkedin_newsletter",
-   "status": "handed to the Mac session 'Marketing — LinkedIn campaign (fork)' (session_01NsrmibBJHfjLX8Sq4Ft9Dy) at about 10:08 Cairo; its scheduled 11:00 task still targets the archived 'Marketing — hub' session (could not be disabled from here)"
+   "status": "published (edition 4 of The Rockit Manifest, owner confirmed in session)",
+   "url": "https://www.linkedin.com/pulse/med-jumps-16-rockit-transport-services-wqbgf/",
+   "published": "2026-12-07, Linkedin Campaign session (Mac, built-in browser)",
+   "checks": "newsletter showed 3 editions before publishing (no duplicate); live page: title, cover 1920x1080, 9 charts in REQUEST order with titles as alt text, 237 list items, 60 subheadings, no placeholders; Share prompt dismissed, no ordinary image post",
+   "note": "the earlier hand-off entry is superseded by this one"
   },
   {
    "channel": "email",
