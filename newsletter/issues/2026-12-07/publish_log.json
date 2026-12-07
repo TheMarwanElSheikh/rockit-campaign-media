@@ -49,5 +49,10 @@
    "wix_campaign_id": "ecc068f4-4f30-48da-bb3b-6c61dc054e15"
   }
  ],
- "released": "2026-12-07 10:00 Cairo (website, native schedule); social posts 10:01–10:02 Cairo from the main session"
+ "released": "2026-12-07 10:00 Cairo (website, native schedule); social posts 10:01–10:02 Cairo from the main session",
+ "runner_verification": {
+  "at": "2026-12-07T08:10Z",
+  "by": "runner session (scheduled Monday task)",
+  "result": "Release already done by the main session, so the runner posted nothing (no duplicates). Independent read-only check: newsletter page shows Voyage 004, 7 Dec and 'The Med jumps 16%.' in 'New this week', 'This week's issue' and first in the archive on desktop and phone; Arabic page shows 004 in 'New this week' and 'This week's issue'. Post URL 200. Every URL in linkedin/REQUEST.md returns 200 except linkedin.com (refuses automated requests). Only broken image: the writer avatar, as before."
+ }
 }
