@@ -25,3 +25,17 @@ Checked 1 Dec 2026 10:21 Cairo.
 | LinkedIn (18956661) | found once | urn:li:share:7530655291697332224 (Windsor date 2026-12-01) |
 
 Nothing missing, nothing doubled.
+
+## Thu 3 Dec 2026 · "Noted with thanks"
+Not checked: the 10:20 check was interrupted before the Windsor reads ran (an approval prompt went unanswered, then the worker restarted).
+
+## Tue 8 Dec 2026 · "On board"
+Checked 8 Dec 2026 10:21 Cairo.
+
+| Channel | Result | Post |
+|---|---|---|
+| Facebook (102089469414840) | found once | 102089469414840_1125810990375350, 2026-12-08T08:00:01Z |
+| Instagram (17841456872839570) | found once | 18188913649422436, https://www.instagram.com/p/DgrhmDtPqhx/, 2026-12-08T08:00:13Z |
+| LinkedIn (18956661) | found once | urn:li:share:7530655422899458048 (Windsor date 2026-12-08) |
+
+Nothing missing, nothing doubled.
