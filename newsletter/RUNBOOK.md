@@ -83,6 +83,16 @@ Brand: the builder uses only the owner's logo files (`rockit-logo`, always on a 
 6. **Commit and push.** Note the commit SHA. The image URL is `https://cdn.jsdelivr.net/gh/TheMarwanElSheikh/rockit-campaign-media@<sha>/newsletter/issues/<date>/visuals/<file>`. Set `img_base` in content.json to that folder URL, then rebuild so email.html points at it.
 7. **Stage on Wix** (nothing public yet):
    - Import the visuals (charts, route map, ACID-style explainer graphic, cover) via `POST /site-media/v1/files/import` from the jsDelivr commit URL, and swap the `@key` image ids in `ricos.json` for the returned media ids.
+   - Add the service link line to `ricos.json` (owner approved, 9 Dec 2026). Put it as its own paragraph right after
+     the standfirst and again just before the sign-off, with real links:
+     "Moving cargo through Egypt this week? [Get A Quote](https://www.rockit-transport.com/get-a-quote) ·
+     [Customs Clearance](https://www.rockit-transport.com/customs-clearance) ·
+     [Ocean Freight](https://www.rockit-transport.com/ocean-freight) ·
+     [Air Freight](https://www.rockit-transport.com/air-freight)"
+     After the closing line add: "Get the Manifest every Monday on LinkedIn:
+     [subscribe](https://www.linkedin.com/newsletters/the-rockit-manifest-7528155028130504705/)". Use the edition's
+     standfirst as the post's SEO meta description. These lines go on the website post only: leave them out of the
+     PDF and the LinkedIn edition, which must match each other.
    - Create the blog draft (`POST /blog/v3/draft-posts`, `publish: false`, slug `rockit-manifest-<NNN>-<topic>`).
    - File it under the newsletter category: `categoryIds: ["23f3ec1c-cf6b-4d10-ad83-869b0e20376c"]` ("The Rockit Manifest", slug `newsletter`). Every issue then appears on the newsletter page, https://www.rockit-transport.com/insights/categories/newsletter.
    - Schedule it natively: `PATCH /blog/v3/draft-posts/{id}` with `action: "UPDATE_SCHEDULE"` and `scheduledPublishDate` = Monday 08:00:00Z (10:00 Cairo, EET). Read it back and confirm `status: SCHEDULED`.
