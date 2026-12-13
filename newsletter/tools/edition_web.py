@@ -44,6 +44,25 @@ def rich(s):
 
 ED_DIR = None
 
+SITE = "https://www.rockit-transport.com"
+LINKEDIN_NL = "https://www.linkedin.com/newsletters/the-rockit-manifest-7528155028130504705/"
+
+
+def link_line(subscribe=False):
+    """Service link line, website post only (owner approved 9 Dec 2026; same as live on Manifest 001-004)."""
+    def L(text, url, blank=False):
+        link = {"url": url, "target": "BLANK", "rel": {"noreferrer": True}} if blank else {"url": url, "target": "SELF"}
+        return {"type": "TEXT", "id": "", "nodes": [], "textData": {"text": text, "decorations": [{"type": "LINK", "linkData": {"link": link}}]}}
+
+    def S(text):
+        return {"type": "TEXT", "id": "", "nodes": [], "textData": {"text": text, "decorations": []}}
+    parts = [S("Moving cargo through Egypt this week? "), L("Get A Quote", SITE + "/get-a-quote"), S(" · "),
+             L("Customs Clearance", SITE + "/customs-clearance"), S(" · "), L("Ocean Freight", SITE + "/ocean-freight"), S(" · "),
+             L("Air Freight", SITE + "/air-freight")]
+    if subscribe:
+        parts += [S(" · "), L("Subscribe On LinkedIn", LINKEDIN_NL, blank=True)]
+    return {"type": "PARAGRAPH", "id": "", "nodes": parts, "paragraphData": {}}
+
 
 class Web:
     def __init__(self, ed, dims):
@@ -172,6 +191,7 @@ class Web:
         n = self.nodes
         n.append(P_(T_(f'Voyage {ed["meta"]["voyage"]} · {ed["meta"]["date_long"]} · {ed["meta"]["pages_label"]} · {len(ed["sources"])} sources, each read and checked', italic=True)))
         n.append(P_(T_(f'Download the full {ed["meta"].get("pages", 16)}-page edition (PDF) ▸', bold=True, link=pdf_url)))
+        n.append(link_line())
         n.append(H_(plain(c["headline"]), 2))
         n.append(P_(T_(plain(c["deck"]), italic=True)))
         n.append(P_(*rich(c["standfirst"])))
@@ -189,6 +209,7 @@ class Web:
         n.append(P_(T_(f'The {ed["meta"].get("pages", 16)}-page PDF has every chart, the full calendar and glossary, and the numbered list of all sources. '),
                     T_("Download it here ▸", bold=True, link=pdf_url)))
         n.append(P_(T_("Send us a lane: ", bold=True), T_("inquiry@rockit.com.eg", link="mailto:inquiry@rockit.com.eg"), T_(" · +20 2 2690 7601 · Rockit. Means what it says.", italic=True)))
+        n.append(link_line(subscribe=True))
         n.append(H_("Sources", 2))
         n.append(P_(T_(f'Numbers in brackets point to this list, the same numbering as the PDF. We read every page between {ed["meta"].get("read_window", "the dates shown")}.', italic=True)))
         n.append({"type": "ORDERED_LIST", "nodes": [{"type": "LIST_ITEM", "nodes": [P_(T_(f'{self.src[i]["name"]}, ', bold=False), T_(self.src[i]["title"], link=self.src[i]["url"]), T_(f', {self.src[i]["date"]}'))]} for i in self.order], "orderedListData": {"indentation": 0}})
