@@ -1,0 +1,18 @@
+{
+ "issue": "005",
+ "staged": "2026-12-13 (Sunday), runner session",
+ "checks": {
+  "logo_gate": "passed: brand/rockit-logo.svg and rockit-logo.png present; PDF cover, back page and footers use the vector logo on light paper; web cover, slides and email header/footer use the owner's logo on white (email logo is the Wix copy byte-identical to edition/logo.png); no dark panel behind the logo",
+  "media": "19 Wix media files (PDF, 4:3 cover, 8 charts, timeline, 8 slides) read READY, return HTTP 200 and are byte-identical to the repository files",
+  "duplicates": "before staging, Wix had no Voyage 005 post, draft or email campaign"
+ },
+ "staging": {
+  "post_id": "b089921e-1dd6-4853-88ec-e46ded825176",
+  "status": "SCHEDULED",
+  "scheduledPublishDate": "2026-12-14T08:00:00Z",
+  "url": "https://www.rockit-transport.com/post/rockit-manifest-005-med-nears-7000",
+  "email_campaign": "91046d98-2d42-46bb-b1cc-ac4a25bdad1b (DRAFT, not sent)",
+  "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_65cb468c14e64a349db85a4a070645a4.pdf"
+ },
+ "results": []
+}

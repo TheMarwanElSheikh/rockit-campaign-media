@@ -1,0 +1,75 @@
+{
+ "issue": "005",
+ "revision": 1,
+ "publish_at": "2026-12-14T10:00:00[Africa/Cairo]",
+ "note": "Staged Sunday 13 Dec in the runner session. The website post is scheduled natively in Wix for 08:00Z; steps 2-4 run after it is live. Images are hosted on Wix (static.wixstatic.com); every file was checked READY, HTTP 200 and byte-identical to the repo.",
+ "wix_site_id": "0e184a47-8d16-405a-9018-42d1181fadd1",
+ "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_65cb468c14e64a349db85a4a070645a4.pdf",
+ "steps": [
+  {
+   "n": 1,
+   "channel": "website",
+   "action": "scheduled (Wix native)",
+   "post_id": "b089921e-1dd6-4853-88ec-e46ded825176",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-005-med-nears-7000",
+   "scheduledPublishDate": "2026-12-14T08:00:00Z",
+   "verify": "GET /blog/v3/posts/{id}: firstPublishedDate present; only if absent after 08:05Z, POST /blog/v3/draft-posts/{id}/publish"
+  },
+  {
+   "n": 2,
+   "channel": "facebook",
+   "connector": "facebook_organic",
+   "account": "102089469414840",
+   "action": "create_photo_post",
+   "params": {
+    "image_url": "https://static.wixstatic.com/media/949f2c_fbfb35d260124c1fb044214a37e5f61c~mv2.jpg",
+    "caption": "The Rockit Manifest · Voyage 005 · Full edition\n\nThe Med nears $7,000.\n\n✓ Asia–Med: Drewry Shanghai–Genoa +4% to $5,793/40ft on 10 Dec; Freightos' daily Asia–Med rate passed $7,000\n✓ This week: Maersk's Med surcharge goes to $2,000/40ft from 14 Dec; MSC's East Med tariff to $7,500 from 15 Dec\n✓ Suez: 68 container ships in the week to 6 Dec, a one-year record (Drewry)\n✓ Hormuz: Iran says ships that call at Israel lose Hormuz access from 1 Jan (announced)\n✓ Egypt: diesel up EGP 2 to EGP 22.50 a litre; urban inflation 14.3% in November; the IMF released its last $2.3bn\n\n16 pages, every figure sourced. Read it online or download the PDF:\nhttps://www.rockit-transport.com/post/rockit-manifest-005-med-nears-7000"
+   }
+  },
+  {
+   "n": 3,
+   "channel": "instagram",
+   "connector": "instagram",
+   "account": "17841456872839570",
+   "action": "create_carousel_post",
+   "params": {
+    "image_urls": [
+     "https://static.wixstatic.com/media/949f2c_fbfb35d260124c1fb044214a37e5f61c~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_40a8be84abaf4bc387caa98a3a88f731~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_44fe99afc25a48a1bf3f4495eca30363~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_ba8d634677b446df97a8aeaf0c161f93~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_bcdd1452c6e34ca4ba79350816c83d6e~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_fc86af7244ec4223b83e59200c3cb99b~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_846fe27847a041f782164db43cccf089~mv2.jpg",
+     "https://static.wixstatic.com/media/949f2c_1274f2a35a944adaa8eca8e181207963~mv2.jpg"
+    ],
+    "caption": "The Rockit Manifest · Voyage 005 · Full edition\nSwipe for the edition →\n\n1 · The Med nears $7,000.\n2 · The briefing: the week in 60 seconds\n3 · Ocean freight: the Med edges towards $7,000\n4 · Suez, Red Sea & Hormuz: a record Suez week\n5 · Air cargo: volumes stall, prices climb\n6 · Geopolitics: Iran's ban on ships that call at Israel\n7 · The Egypt desk: fuel up 10%, inflation 14.3%\n8 · The toolkit: your landed cost, line by line\n\n16 pages, every figure sourced. The full edition is on rockit-transport.com (link in bio).\n\nMeans what it says.\n\n#RockitManifest #FreightForwarding #Logistics #Egypt #SuezCanal #RedSea #Shipping #Cairo #Alexandria"
+   }
+  },
+  {
+   "n": 4,
+   "channel": "google_business",
+   "connector": "google_my_business",
+   "account": "locations/16077331135089168616",
+   "action": "create_local_post",
+   "params": {
+    "summary": "The Rockit Manifest, Voyage 005: Asia–Med freight nears $7,000 per 40ft as the mid-December increases arrive, Suez had its busiest container week in a year, and in Egypt diesel rose EGP 2 a litre as inflation reached 14.3%. 16 pages on ocean and air freight, trade policy and the Egypt desk, every figure sourced.",
+    "photo_url": "https://static.wixstatic.com/media/949f2c_6c79312f0d524656abac1f19e8b380c5~mv2.jpg",
+    "cta_type": "LEARN_MORE",
+    "cta_url": "https://www.rockit-transport.com/post/rockit-manifest-005-med-nears-7000"
+   }
+  }
+ ],
+ "linkedin": "No ordinary LinkedIn image post (owner, 23 Nov 2026). The edition goes out as the LinkedIn newsletter edition from the owner's Mac session, from linkedin/REQUEST.md.",
+ "email": {
+  "wix_campaign_id": "91046d98-2d42-46bb-b1cc-ac4a25bdad1b",
+  "status": "DRAFT — not sent (owner sends manually)"
+ },
+ "rules": [
+  "Step 1 must be live before 2-4.",
+  "Check each channel's last 3 days before posting; skip a channel that already carries Voyage 005.",
+  "A 4xx on any step: do not retry with altered content; report it.",
+  "A timeout: check the channel for the post before any retry.",
+  "Do not send the email campaign."
+ ]
+}
