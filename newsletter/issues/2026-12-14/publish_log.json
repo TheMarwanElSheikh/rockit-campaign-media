@@ -14,5 +14,49 @@
   "email_campaign": "91046d98-2d42-46bb-b1cc-ac4a25bdad1b (DRAFT, not sent)",
   "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_65cb468c14e64a349db85a4a070645a4.pdf"
  },
- "results": []
+ "results": [
+  {
+   "channel": "website",
+   "status": "published (native schedule)",
+   "post_id": "b089921e-1dd6-4853-88ec-e46ded825176",
+   "firstPublishedDate": "2026-12-14T08:00:07.956Z",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-005-med-nears-7000",
+   "media_check": "19 files READY and HTTP 200 at 12:05Z",
+   "site_check": "Chromium 12:04Z: newsletter page shows Voyage 005, December 14, 2026 and 'The Med Nears $7,000.' in 'New this week', in 'This week's issue' and first in the archive, on desktop (1366px), phone (iPhone 13) and Arabic (/ar). Post renders (200). Only broken image: the blog writer avatar (member profile photo), as in earlier weeks. A plain curl of the post URL returned a stale cached 404 at 12:02Z; it returned 200 from 12:08Z."
+  },
+  {
+   "channel": "facebook",
+   "status": "NOT POSTED: held for the owner",
+   "reason": "Windsor get_data refused: reads are paused because the account is on the Free plan (1 account) with 7 connected. The required no-duplicates read of the last 3 days could not run. Windsor action history shows no Voyage 005 post by anyone through Windsor."
+  },
+  {
+   "channel": "instagram",
+   "status": "NOT POSTED: held for the owner",
+   "reason": "same as facebook"
+  },
+  {
+   "channel": "google_business",
+   "status": "NOT POSTED: held for the owner",
+   "reason": "same as facebook"
+  },
+  {
+   "channel": "linkedin",
+   "status": "no ordinary image post (owner, 23 Nov 2026)"
+  },
+  {
+   "channel": "linkedin_newsletter",
+   "status": "handed to the Mac session",
+   "detail": "linkedin/REQUEST.md and article_body.html present; all 14 non-LinkedIn URLs in REQUEST.md return 200 (linkedin.com is blocked from this session)"
+  },
+  {
+   "channel": "email",
+   "status": "DRAFT, not sent",
+   "wix_campaign_id": "91046d98-2d42-46bb-b1cc-ac4a25bdad1b"
+  }
+ ],
+ "release_run": {
+  "fired": "2026-12-14T08:05:28Z",
+  "reached_runner": "2026-12-14T12:01:36Z",
+  "note": "the Monday task reached the runner about 4 hours late"
+ }
 }
