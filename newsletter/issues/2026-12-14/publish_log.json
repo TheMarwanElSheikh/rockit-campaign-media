@@ -45,8 +45,10 @@
   },
   {
    "channel": "linkedin_newsletter",
-   "status": "handed to the Mac session",
-   "detail": "linkedin/REQUEST.md and article_body.html present; all 14 non-LinkedIn URLs in REQUEST.md return 200 (linkedin.com is blocked from this session)"
+   "status": "published",
+   "url": "https://www.linkedin.com/pulse/med-nears-7000-rockit-transport-services-08yne/",
+   "published": "2026-12-14, Mac session (marketing hub), owner approved Publish",
+   "detail": "Edition 5 of The Rockit Manifest from the RTSL page. Body = article_body.html without the duplicate headline (no website-only link lines); 9 charts with their titles as alt text; cover 1920x1080 from the Wix 1200x900 jpg on white with the gold bar stretched full width; intro 'The Rockit Manifest · Voyage 005 · 14 December 2026 · Full edition' / headline / standfirst. Live page: 59 subheadings, 240 list items, 9 chart images. Share prompt closed without sharing. No email sent."
   },
   {
    "channel": "email",
