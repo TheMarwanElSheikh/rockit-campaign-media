@@ -50,3 +50,14 @@ Checked 10 Dec 2026 10:21 Cairo.
 | LinkedIn (18956661) | found once | urn:li:share:7530659011013079040 (Windsor date 2026-12-10) |
 
 Nothing missing, nothing doubled.
+
+## Tue 15 Dec 2026 · "Minor delay"
+Checked 15 Dec 2026 10:21 Cairo. **Not checked.**
+
+| Channel | Result | Post |
+|---|---|---|
+| Facebook (102089469414840) | not checked | Windsor get_data refused |
+| Instagram (17841456872839570) | not checked | Windsor get_data refused |
+| LinkedIn (18956661) | not checked | Windsor get_data refused |
+
+Windsor answered "reads are paused": the account is on the Free plan (1 account) with 7 connected. Reads resume about a minute after an upgrade to Standard or after 6 accounts are disconnected. Nothing was posted, edited or deleted.
