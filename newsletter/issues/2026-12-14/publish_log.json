@@ -68,5 +68,8 @@
   "fired": "2026-12-14T08:05:28Z",
   "reached_runner": "2026-12-14T12:01:36Z",
   "note": "the Monday task reached the runner about 4 hours late"
- }
+ },
+ "notes": [
+  "15 Dec 08:29-08:33Z: the runner session also sent the Facebook and Instagram calls a few seconds after another session posted them; Windsor's duplicate guard did not run them again (Facebook post 102089469414840_1154016600888122, Instagram media 17957551512354559, each published once). The runner did not send the Google Business call: it already had the post (localPosts/5111410304530908911, LIVE)."
+ ]
 }

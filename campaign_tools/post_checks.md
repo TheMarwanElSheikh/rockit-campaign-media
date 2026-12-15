@@ -52,12 +52,12 @@ Checked 10 Dec 2026 10:21 Cairo.
 Nothing missing, nothing doubled.
 
 ## Tue 15 Dec 2026 · "Minor delay"
-Checked 15 Dec 2026 10:21 Cairo. **Not checked.**
+Checked 15 Dec 2026 10:28 Cairo (the 10:21 run was refused: Windsor reads were paused until the owner fixed the plan).
 
 | Channel | Result | Post |
 |---|---|---|
-| Facebook (102089469414840) | not checked | Windsor get_data refused |
-| Instagram (17841456872839570) | not checked | Windsor get_data refused |
-| LinkedIn (18956661) | not checked | Windsor get_data refused |
+| Facebook (102089469414840) | found once | 102089469414840_1125811943708588, 2026-12-15T08:00:10Z |
+| Instagram (17841456872839570) | found once | 18124123799061054, https://www.instagram.com/p/Dg9jLwNQQdH/, 2026-12-15T08:00:26Z |
+| LinkedIn (18956661) | found once | urn:li:share:7530655556596867073 (Windsor date 2026-12-15) |
 
-Windsor answered "reads are paused": the account is on the Free plan (1 account) with 7 connected. Reads resume about a minute after an upgrade to Standard or after 6 accounts are disconnected. Nothing was posted, edited or deleted.
+Nothing missing, nothing doubled.
