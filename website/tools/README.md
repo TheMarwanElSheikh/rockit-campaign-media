@@ -10,7 +10,7 @@ until 30 Nov 2026 there was no copy of their code anywhere else.
 | /vessel-schedules | `949f2c_25b511c482afafadd62cd07a1455c11e` | `originals/vessel-schedules.html` |
 | /load-calculator | `949f2c_de17b64adf271a33f79070aea5b8a48c` | `originals/load-calculator.html` |
 | /vessel-tracking | `949f2c_4bbde6842aec97c7dc2b50586632c309` | `originals/vessel-tracking.html` |
-| /flight-tracking | `949f2c_175621c4acf5ce2c89cd1363bdd81edd` | `originals/flight-tracking.html` (fixed: `flight-tracking.html`) |
+| /flight-tracking | `949f2c_175621c4acf5ce2c89cd1363bdd81edd` (live now: `949f2c_952a02b5381e4b172f541d3df0b4d506`) | `originals/flight-tracking.html` (live: `flight-tracking.html`) |
 | /chargeable-weight | `949f2c_fffe2c9d5ed12eabd0d96c937d6920f1` | `originals/chargeable-weight.html` |
 | /duties-taxes-calculator | `949f2c_5f50a2616cc9b942b9ca2212854b05d8` | `originals/duties-taxes-calculator.html` |
 
@@ -44,10 +44,16 @@ What changed (`build/patch-flight-tracking.py` applies every change to the origi
 
 ## How it is deployed
 
-`dist/flight-tracking.txt` (identical to `flight-tracking.html`) is uploaded to the site's Media Manager, and the
-site's custom code embed **"Rockit tools: fixed tool code"** swaps it into the iframe at page load. It does this only
-while the iframe still points at the original embed file above: if the element's code is ever replaced in Wix Studio,
-the file name changes, the swap stops, and the editor's version shows.
+Pasted into the Embed HTML element in Wix Studio and published; first seen live on 15 Dec 2026, serving
+`949f2c_952a02b5381e4b172f541d3df0b4d506.html` on /flight-tracking and /ar/flight-tracking. Wix names the file after the
+MD5 of the code, so `md5sum flight-tracking.html` must print `952a02b5381e4b172f541d3df0b4d506` while this copy matches
+the live site.
 
-To make the fix native instead, paste `flight-tracking.html` into the flight tracking Embed HTML element in Wix Studio,
-publish, then delete the custom code embed.
+`flight-tracking.html` is the code as served live on 15 Dec 2026. It contains every fix above, plus later additions made
+in the editor: scheduled departure/arrival times and route from the site's `/flight` backend (AeroDataBox), about 20
+more regional carriers, date formatting in the page language, and a "Last seen" state. `dist/flight-tracking.txt` is
+the 30 Nov version used by the retired custom-code swap; it is no longer used.
+
+Checked on the live site on 15 Dec 2026 (desktop and 390 px phone, English and Arabic): map shows aircraft near Cairo;
+MS789 (airborne as MSR789) gives a live card labelled "EgyptAir"; MS9998 gives "Not airborne" and the nearby aircraft
+stay on the map; AWB 020-12345675 is valid (Lufthansa Cargo); 020-12345678 reports a check-digit mismatch.
