@@ -26,18 +26,26 @@
   },
   {
    "channel": "facebook",
-   "status": "NOT POSTED: held for the owner",
-   "reason": "Windsor get_data refused: reads are paused because the account is on the Free plan (1 account) with 7 connected. The required no-duplicates read of the last 3 days could not run. Windsor action history shows no Voyage 005 post by anyone through Windsor."
+   "status": "published",
+   "posted": "2026-12-15 (one day late; held on 14 Dec while Windsor reads were paused)",
+   "post_id": "102089469414840_1154016600888122",
+   "photo_id": "1154016574221458",
+   "pre_check": "Windsor reads worked again on 15 Dec. Check before posting (11-15 Dec): no Voyage 005 on the channel, none among the 8 scheduled Facebook posts, none in Windsor's action history."
   },
   {
    "channel": "instagram",
-   "status": "NOT POSTED: held for the owner",
-   "reason": "same as facebook"
+   "status": "published",
+   "posted": "2026-12-15 (one day late; held on 14 Dec while Windsor reads were paused)",
+   "media_id": "17957551512354559",
+   "items": 8,
+   "pre_check": "Windsor reads worked again on 15 Dec. Check before posting (11-15 Dec): no Voyage 005 on the channel, none among the 8 scheduled Facebook posts, none in Windsor's action history."
   },
   {
    "channel": "google_business",
-   "status": "NOT POSTED: held for the owner",
-   "reason": "same as facebook"
+   "status": "published (state PROCESSING when submitted)",
+   "posted": "2026-12-15 (one day late; held on 14 Dec while Windsor reads were paused)",
+   "post_name": "accounts/114923165479306105082/locations/16077331135089168616/localPosts/5111410304530908911",
+   "pre_check": "Windsor reads worked again on 15 Dec. Check before posting (11-15 Dec): no Voyage 005 on the channel, none among the 8 scheduled Facebook posts, none in Windsor's action history."
   },
   {
    "channel": "linkedin",
