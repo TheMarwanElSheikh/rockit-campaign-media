@@ -108,7 +108,7 @@ Brand: the builder uses only the owner's logo files (`rockit-logo`, always on a 
 2. **Find the plan.** Open `issues/<today>/publish_plan.json`. If it is missing, report and stop. Never improvise an issue on Monday.
 3. **Publish in order.**
    - Wix: the post goes live natively at 10:00:00. Verify with `GET /blog/v3/posts/{id}` (`firstPublishedDate` present). Only if it is not live, publish it with `POST /blog/v3/draft-posts/{id}/publish`.
-   - Then LinkedIn, Facebook, Instagram and Google Business via Windsor `execute_action` with the exact params.
+   - Then Facebook, Instagram (stories) and Google Business via Windsor with the exact params. No ordinary LinkedIn post.
 4. **Failures.** If a step fails, do not retry with altered content. Report it with the error.
 5. **Report.** Give the result per channel, with links. Remind the user that the email draft is ready to send by hand in Wix Email Marketing.
 
@@ -148,10 +148,18 @@ Brand: the builder uses only the owner's logo files (`rockit-logo`, always on a 
 - Direct labels on every bar, and honest zero baselines.
 - Light 600px PNGs rendered at 2×.
 
-**Social:**
-- Instagram gets a five-slide 4:5 carousel (`slide_1..5.jpg`).
-- LinkedIn and Facebook get `slide_1.jpg`.
-- Google Business gets `cover_4x3.jpg`.
+**Social (owner, 16 Dec 2026, from Voyage 006):**
+- Instagram: **stories, not a feed carousel.** All 8 pages as 1080×1920 story frames (`edition/web/story_01..08.jpg`),
+  posted one story per frame in page order (Windsor `instagram_create_story`, `image_url` only: stories take no caption).
+  Sunday staging makes them with `python3 tools/make_stories.py issues/<date>`: each 1080×1350 carousel slide, unchanged,
+  centred on cream (#efe9d9) with a soft shadow, the same layout as `newsletter/stories/manifest-v00N-*.jpg`. Import them
+  into Wix Media with the other images (READY + HTTP 200) and put the static.wixstatic.com URLs in `publish_plan.json`.
+  The API cannot add stories to a highlight: the owner adds them to the "Newsletter" highlight in the Instagram app.
+  Stories may not appear in Windsor `get_data`; for the duplicate check also read `get_action_history` for this issue's
+  story URLs before posting.
+- Facebook: the regular feed photo post with `slide_01.jpg`, unchanged.
+- Google Business: the local post with `cover_full_4x3.jpg`, unchanged.
+- LinkedIn: only the newsletter edition (owner, 23 Nov 2026); no ordinary image post.
 
 ## LinkedIn newsletter edition (every issue)
 
@@ -194,7 +202,7 @@ trusted devices, and every task aimed at it since then failed with ACCESS_DENIED
 | Task | When (Cairo) | Where | What |
 |---|---|---|---|
 | Rockit Manifest – Sunday staging (runner) | Sun 13:47 | runner | research, 16-page edition, Wix draft scheduled for Mon 10:00, email draft, publish_plan.json, `linkedin/REQUEST.md` + `article_body.html` |
-| Rockit Manifest – Monday 10:00 publish (runner) | Mon 10:05 | runner | website check, Facebook, Instagram carousel, Google Business. **No LinkedIn image post.** |
+| Rockit Manifest – Monday 10:00 publish (runner) | Mon 10:05 | runner | website check, Facebook feed post, Instagram stories (8 frames), Google Business. **No LinkedIn image post.** |
 | Rockit Manifest – LinkedIn newsletter edition (Mac) | Mon 11:00 | owner's Mac session "Marketing — LinkedIn campaign (fork)" | reads `issues/<date>/linkedin/REQUEST.md` from GitHub and publishes the edition; asks the owner to confirm. Runs only while that session is open on the Mac. |
 | LiF dispatcher 09:30 / 19:00 | daily | runner | Lost in Forwarding slots, with the no-duplicates check (`campaign_tools/posted.json` + live channel) |
 
