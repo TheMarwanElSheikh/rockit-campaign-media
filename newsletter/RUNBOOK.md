@@ -158,7 +158,7 @@ Brand: the builder uses only the owner's logo files (`rockit-logo`, always on a 
   Stories may not appear in Windsor `get_data`; for the duplicate check also read `get_action_history` for this issue's
   story URLs before posting.
 - Facebook: the regular feed photo post with `slide_01.jpg`, unchanged.
-- Google Business: the local post with `cover_full_4x3.jpg`, unchanged.
+- Google Business (owner, 16 Dec 2026, from Voyage 006): the local post matches that week's Facebook feed post. `photo_url` is the same image as the Facebook step (`slide_01`, not `cover_full_4x3`). `summary` is the Facebook caption with its last line (the article URL) removed, and "Read it online or download the PDF:" replaced by "Tap Learn more to read it online or download the PDF." (at most 1,500 characters). `cta_type` is LEARN_MORE and `cta_url` is the article URL. Sunday staging writes these values into publish_plan.json. Voyages 001–005 were changed to this format on 16 Dec.
 - LinkedIn: only the newsletter edition (owner, 23 Nov 2026); no ordinary image post.
 
 ## LinkedIn newsletter edition (every issue)
