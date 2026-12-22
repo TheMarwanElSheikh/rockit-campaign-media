@@ -1,0 +1,112 @@
+{
+ "issue": "006",
+ "revision": 1,
+ "publish_at": "2026-12-22 (released late; dated Monday 21 Dec)",
+ "note": "The Sunday staging and Monday release tasks reached the runner only on Tue 22 Dec. The owner chose 'Release 006 late'. Staged and released on 22 Dec in the runner session. Images are hosted on Wix (static.wixstatic.com); every file was checked READY, HTTP 200 and byte-identical to the repo.",
+ "wix_site_id": "0e184a47-8d16-405a-9018-42d1181fadd1",
+ "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_e23083176431451cb6099e556dc7bd1c.pdf",
+ "steps": [
+  {
+   "n": 1,
+   "channel": "website",
+   "action": "published directly (late release, no native schedule)",
+   "post_id": "2198e4d4-7e4d-419c-8147-3c2257af577c",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-006-january-tariffs"
+  },
+  {
+   "n": 2,
+   "channel": "facebook",
+   "connector": "facebook_organic",
+   "account": "102089469414840",
+   "action": "create_photo_post",
+   "params": {
+    "image_url": "https://static.wixstatic.com/media/949f2c_98cb83cf90464f0c8d768af6225e815c~mv2.jpg",
+    "caption": "The Rockit Manifest · Voyage 006 · Full edition\n\nJanuary opens at $8,100.\n\n✓ Asia–Med: Drewry Shanghai–Genoa +15% to $6,670/40ft on 17 Dec; the Freightos Asia–Med index at $7,406\n✓ January: MSC's Far East–East Med tariff goes to $8,100/40ft on 1 Jan, CMA CGM's to $8,700; both expire by 14 Jan\n✓ Suez: 726 transits and $373m of revenue on 1–15 Dec, double last year (Suez Canal Authority)\n✓ Red Sea and Hormuz: a tanker sunk off Djibouti on 16 Dec, attacker unconfirmed; 15 ships struck in the Gulf on 12–18 Dec\n✓ Egypt: the Central Bank held its deposit rate at 20%; licensed-brand importers can now join the GOEIC register\n\n16 pages, every figure sourced. Read it online or download the PDF:\nhttps://www.rockit-transport.com/post/rockit-manifest-006-january-tariffs"
+   }
+  },
+  {
+   "n": 3,
+   "channel": "instagram",
+   "connector": "instagram",
+   "account": "17841456872839570",
+   "action": "create_story",
+   "note": "Stories, not a carousel (owner, 16 Dec 2026): one call per frame, in page order, image_url only.",
+   "frames": [
+    {
+     "frame": 1,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_ffe3f33c67a74b8ba017cc6dd4597fca~mv2.jpg"
+     }
+    },
+    {
+     "frame": 2,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_e5986807b07f49818fe1ec697e64c03d~mv2.jpg"
+     }
+    },
+    {
+     "frame": 3,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_32823ace5ac246e68b14f31519043c81~mv2.jpg"
+     }
+    },
+    {
+     "frame": 4,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_5012c2dddecd480087be87548287d7df~mv2.jpg"
+     }
+    },
+    {
+     "frame": 5,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_95651ac3dffb4a1da0b8b84e83db7ae7~mv2.jpg"
+     }
+    },
+    {
+     "frame": 6,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_0dca885d27b6475a9a6f7ec5005c64ff~mv2.jpg"
+     }
+    },
+    {
+     "frame": 7,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_0f3ca38772284e2e8e8435f9139f4f54~mv2.jpg"
+     }
+    },
+    {
+     "frame": 8,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_ffc7416171324e37b06b65da9b6bd1bc~mv2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "channel": "google_business",
+   "connector": "google_my_business",
+   "account": "locations/16077331135089168616",
+   "action": "create_local_post",
+   "note": "Matches the Facebook post (owner, 16 Dec 2026).",
+   "params": {
+    "summary": "The Rockit Manifest · Voyage 006 · Full edition\n\nJanuary opens at $8,100.\n\n✓ Asia–Med: Drewry Shanghai–Genoa +15% to $6,670/40ft on 17 Dec; the Freightos Asia–Med index at $7,406\n✓ January: MSC's Far East–East Med tariff goes to $8,100/40ft on 1 Jan, CMA CGM's to $8,700; both expire by 14 Jan\n✓ Suez: 726 transits and $373m of revenue on 1–15 Dec, double last year (Suez Canal Authority)\n✓ Red Sea and Hormuz: a tanker sunk off Djibouti on 16 Dec, attacker unconfirmed; 15 ships struck in the Gulf on 12–18 Dec\n✓ Egypt: the Central Bank held its deposit rate at 20%; licensed-brand importers can now join the GOEIC register\n\n16 pages, every figure sourced. Tap Learn more to read it online or download the PDF.",
+    "photo_url": "https://static.wixstatic.com/media/949f2c_98cb83cf90464f0c8d768af6225e815c~mv2.jpg",
+    "cta_type": "LEARN_MORE",
+    "cta_url": "https://www.rockit-transport.com/post/rockit-manifest-006-january-tariffs"
+   }
+  }
+ ],
+ "linkedin": "No ordinary LinkedIn image post (owner, 23 Nov 2026). The edition goes out as the LinkedIn newsletter edition from the owner's Mac session, from linkedin/REQUEST.md.",
+ "email": {
+  "wix_campaign_id": "91f8a9c7-50f6-48f3-bdb0-803934af722f",
+  "status": "DRAFT — not sent (owner sends manually)"
+ },
+ "rules": [
+  "Step 1 must be live before 2-4.",
+  "Check each channel's last 3 days and Windsor's action history before posting; skip a channel that already carries Voyage 006.",
+  "A 4xx on any step: do not retry with altered content; report it.",
+  "A timeout: check the channel and the action history before any retry; never repost a story frame.",
+  "Do not send the email campaign."
+ ]
+}

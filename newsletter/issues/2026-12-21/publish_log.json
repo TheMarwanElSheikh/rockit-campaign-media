@@ -1,0 +1,61 @@
+{
+ "issue": "006",
+ "staged_and_released": "2026-12-22 (Tuesday), runner session; dated Monday 21 Dec",
+ "late": "The Sunday staging task (fired 20 Dec 11:49Z) and the Monday release task (fired 21 Dec 08:05Z) reached the runner only at 22 Dec 08:20Z. The owner chose 'Release 006 late' on 22 Dec.",
+ "checks": {
+  "logo_gate": "passed: brand/rockit-logo.svg and rockit-logo.png present; PDF cover, back page and footers use the vector logo on light paper; web cover, slides, story frames and email header/footer use the owner's logo on white or cream (email logo is the Wix copy, byte-identical to edition/logo.png); no dark panel behind the logo",
+  "media": "27 Wix media files (PDF, 4:3 cover, 8 charts, timeline, 8 slides, 8 story frames) read READY, return HTTP 200 and are byte-identical to the repository files",
+  "duplicates": "before publishing: no Voyage 006 among Wix drafts or published posts; none on Facebook or Instagram (Windsor get_data, 16-22 Dec); none in Windsor's action history"
+ },
+ "results": [
+  {
+   "channel": "website",
+   "status": "published",
+   "post_id": "2198e4d4-7e4d-419c-8147-3c2257af577c",
+   "firstPublishedDate": "2026-12-22T09:18:18.506Z",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-006-january-tariffs",
+   "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_e23083176431451cb6099e556dc7bd1c.pdf",
+   "site_check": "Chromium 09:19Z: the newsletter page shows Voyage 006, December 22, 2026 and 'January Opens At $8,100.' in 'New this week', in 'This week's issue' and first in the archive (ahead of 005), on desktop (1366px), phone (iPhone 13) and Arabic (/ar). The post renders (200). Only broken image: the blog writer avatar (member profile photo), as in earlier weeks."
+  },
+  {
+   "channel": "facebook",
+   "status": "published",
+   "post_id": "102089469414840_1161265500163232",
+   "photo_id": "1161265473496568"
+  },
+  {
+   "channel": "instagram_stories",
+   "status": "published, 8 frames in page order (stories, not a carousel: owner, 16 Dec 2026)",
+   "media_ids": [
+    "18141520273639028",
+    "18127435291939190",
+    "18004600290108265",
+    "18111370244340856",
+    "18101045030248820",
+    "18124117906778271",
+    "18035968544922208",
+    "18508080985108617"
+   ],
+   "note": "The API cannot add stories to a highlight: the owner adds them to the 'Newsletter' highlight in the Instagram app within 24 hours."
+  },
+  {
+   "channel": "google_business",
+   "status": "published (state PROCESSING when submitted)",
+   "post_name": "accounts/114923165479306105082/locations/16077331135089168616/localPosts/8702345617822882063",
+   "format": "matches the Facebook post: slide_01, caption without the URL line, Learn more button (owner, 16 Dec 2026)"
+  },
+  {
+   "channel": "linkedin",
+   "status": "no ordinary image post (owner, 23 Nov 2026)"
+  },
+  {
+   "channel": "linkedin_newsletter",
+   "status": "prepared, not published: linkedin/REQUEST.md and article_body.html are ready for the owner's Mac session"
+  },
+  {
+   "channel": "email",
+   "status": "DRAFT, not sent",
+   "wix_campaign_id": "91f8a9c7-50f6-48f3-bdb0-803934af722f"
+  }
+ ]
+}
