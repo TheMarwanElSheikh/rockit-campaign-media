@@ -92,9 +92,8 @@ def build(ed, pdf, web, img):
                     if x.get("k") == "box":
                         read = x
     R = []
-    # header: the owner's logo on white
-    R.append(f'<tr><td style="background:#ffffff;padding:30px 36px 22px 36px;"><img src="{e(img)}logo.png" width="250" alt="Rock it Transport Services" '
-             f'style="display:block;width:250px;height:auto;border:0;"></td></tr>')
+    # no separate logo header: the cover image below already carries the owner's logo, and two looked like a
+    # duplicate header (owner, 22 Dec 2026). The logo still closes the email in the footer.
     R.append(gold_rule())
     R.append(f'<tr><td style="background:{PAPER};padding:11px 36px;border-bottom:1px solid {RULE};">'
              f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
