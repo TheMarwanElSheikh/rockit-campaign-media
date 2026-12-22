@@ -1,0 +1,3133 @@
+{
+ "meta": {
+  "voyage": "006",
+  "date_long": "21 December 2026",
+  "pages_label": "Full edition · 16 pages",
+  "pages": 16,
+  "read_window": "14 and 22 December 2026",
+  "title": "The Rockit Manifest · Voyage 006 · Full edition"
+ },
+ "sources": {
+  "drewry": {
+   "name": "Drewry",
+   "title": "World Container Index - 17 Dec",
+   "date": "17 Dec 2026",
+   "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
+  },
+  "drewry_prev": {
+   "name": "Drewry",
+   "title": "World Container Index, 19 Nov to 10 Dec (read for Voyages 002–005)",
+   "date": "19 Nov–10 Dec 2026",
+   "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
+  },
+  "drewry_cst": {
+   "name": "Drewry",
+   "title": "Cancelled Sailings Tracker - 18 Dec",
+   "date": "18 Dec 2026",
+   "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/cancelled-sailings-tracker"
+  },
+  "freightos": {
+   "name": "Freightos",
+   "title": "Transpac and Asia-Europe ocean rates continue to diverge – December 15, 2026 Update",
+   "date": "15 Dec 2026",
+   "url": "https://www.freightos.com/freight-resources/transpac-and-asia-europe-ocean-rates-continue-to-diverge-december-15-2026-update/"
+  },
+  "baltic": {
+   "name": "Hellenic Shipping News / Baltic Exchange",
+   "title": "Container Report – Week 51",
+   "date": "21 Dec 2026",
+   "url": "https://www.hellenicshippingnews.com/container-report-week-51-2/"
+  },
+  "xen_out": {
+   "name": "Xeneta",
+   "title": "2026 broke the budget. 2027 gives buyers a window to rebuild it.",
+   "date": "14 Dec 2026",
+   "url": "https://www.xeneta.com/blog/2026-broke-the-budget-2027-gives-buyers-a-window-to-rebuild-it"
+  },
+  "xen_srs": {
+   "name": "Xeneta",
+   "title": "Xeneta Schedule Reliability Scorecard - November 2026",
+   "date": "15 Dec 2026",
+   "url": "https://www.xeneta.com/blog/xeneta-schedule-reliability-scorecard-november-2026"
+  },
+  "xen_con": {
+   "name": "Hellenic Shipping News / Xeneta",
+   "title": "How to get more value from your 2027 container contracts",
+   "date": "18 Dec 2026",
+   "url": "https://www.hellenicshippingnews.com/how-to-get-more-value-from-your-2027-container-contracts/"
+  },
+  "cn_msc_jan": {
+   "name": "Container News",
+   "title": "MSC raises Far East freight rates to Europe, North Africa and Black Sea for January",
+   "date": "18 Dec 2026",
+   "url": "https://container-news.com/msc-raises-far-east-freight-rates-to-europe-north-africa-and-black-sea-for-january/"
+  },
+  "cn_cma_jan": {
+   "name": "Container News",
+   "title": "CMA CGM raises Asia–Mediterranean freight rates for January",
+   "date": "17 Dec 2026",
+   "url": "https://container-news.com/cma-cgm-raises-asia-mediterranean-freight-rates-for-january/"
+  },
+  "cn_cma_isc": {
+   "name": "Container News",
+   "title": "CMA CGM revises Indian subcontinent freight rates to Europe, North Africa and Latin America",
+   "date": "21 Dec 2026",
+   "url": "https://container-news.com/cma-cgm-revises-indian-subcontinent-freight-rates-to-europe-north-africa-and-latin-america/"
+  },
+  "cn_hl_isc": {
+   "name": "Container News",
+   "title": "Hapag-Lloyd raises freight rates from Indian subcontinent to Europe",
+   "date": "16 Dec 2026",
+   "url": "https://container-news.com/hapag-lloyd-raises-freight-rates-from-indian-subcontinent-to-europe/"
+  },
+  "cn_maersk_ne": {
+   "name": "Container News",
+   "title": "Maersk raises Far East Asia–North Europe peak season surcharge",
+   "date": "15 Dec 2026",
+   "url": "https://container-news.com/maersk-raises-far-east-asia-north-europe-peak-season-surcharge/"
+  },
+  "cn_one_efs": {
+   "name": "Container News",
+   "title": "ONE revises Emergency Fuel Surcharge across global trades",
+   "date": "16 Dec 2026",
+   "url": "https://container-news.com/one-revises-emergency-fuel-surcharge-across-global-trades/"
+  },
+  "cn_sca": {
+   "name": "Container News",
+   "title": "Suez Canal revenues double as vessel traffic surges in first half of December",
+   "date": "17 Dec 2026",
+   "url": "https://container-news.com/suez-canal-revenues-double-as-vessel-traffic-surges-in-first-half-of-december/"
+  },
+  "ww_suez": {
+   "name": "Hellenic Shipping News / Windward",
+   "title": "Container Ships Return to the Suez, Now Using it as Often as the Cape",
+   "date": "21 Dec 2026",
+   "url": "https://www.hellenicshippingnews.com/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/"
+  },
+  "cn_bimco": {
+   "name": "Container News",
+   "title": "BIMCO warns of significant container shipping oversupply in 2027 and 2028",
+   "date": "18 Dec 2026",
+   "url": "https://container-news.com/bimco-warns-of-significant-container-shipping-oversupply-in-2027-and-2028/"
+  },
+  "cn_premier": {
+   "name": "Container News",
+   "title": "HMM and Yang Ming unveil 2027 East-West networks with planned Suez Canal return",
+   "date": "15 Dec 2026",
+   "url": "https://container-news.com/hmm-and-yang-ming-unveil-2027-east-west-networks-with-planned-suez-canal-return/"
+  },
+  "maersk_gem": {
+   "name": "Hellenic Shipping News / Maersk",
+   "title": "Maersk and Hapag-Lloyd build further resilience into customers' supply chains with updated Gemini network",
+   "date": "16 Dec 2026",
+   "url": "https://www.hellenicshippingnews.com/maersk-and-hapag-lloyd-build-further-resilience-into-customers-supply-chains-with-updated-gemini-network/"
+  },
+  "sb_prices": {
+   "name": "Ship & Bunker",
+   "title": "Bunker prices (Global 20 Ports, Fujairah, Singapore, Rotterdam, Piraeus), values dated 21 Dec",
+   "date": "fetched 22 Dec 2026",
+   "url": "https://shipandbunker.com/prices"
+  },
+  "sb_prev": {
+   "name": "Ship & Bunker",
+   "title": "Bunker prices, values dated 11 Dec (read for Voyage 005)",
+   "date": "fetched 13 Dec 2026",
+   "url": "https://shipandbunker.com/prices"
+  },
+  "cn_epic": {
+   "name": "Container News",
+   "title": "CMA CGM adds Port Said and revises EPIC service rotation",
+   "date": "20 Dec 2026",
+   "url": "https://container-news.com/cma-cgm-adds-port-said-and-revises-epic-service-rotation/"
+  },
+  "cn_kmtc": {
+   "name": "Container News",
+   "title": "KMTC to take slots on Far East–Red Sea service",
+   "date": "21 Dec 2026",
+   "url": "https://container-news.com/kmtc-to-take-slots-on-far-east-red-sea-service/"
+  },
+  "cn_ym": {
+   "name": "Container News",
+   "title": "Yang Ming expands China–Red Sea coverage through slot agreement",
+   "date": "20 Dec 2026",
+   "url": "https://container-news.com/yang-ming-expands-china-red-sea-coverage-through-slot-agreement/"
+  },
+  "cn_cul": {
+   "name": "Container News",
+   "title": "CU Lines restructures Red Sea network and introduces ME3 service",
+   "date": "14 Dec 2026",
+   "url": "https://container-news.com/cu-lines-restructures-red-sea-network-and-introduces-me3-service/"
+  },
+  "cn_emusa": {
+   "name": "Container News",
+   "title": "MSC reshapes three services across Mediterranean and Asia–US trades",
+   "date": "14 Dec 2026",
+   "url": "https://container-news.com/msc-reshapes-three-services-across-mediterranean-and-asia-us-trades/"
+  },
+  "cn_inland": {
+   "name": "Container News",
+   "title": "Maersk to raise inland transport rates in Egypt retroactively",
+   "date": "15 Dec 2026",
+   "url": "https://container-news.com/maersk-to-raise-inland-transport-rates-in-egypt-retroactively/"
+  },
+  "en_ports": {
+   "name": "Hellenic Shipping News / Euronews",
+   "title": "Egypt expands port capacity as global shipping giants invest",
+   "date": "20 Dec 2026",
+   "url": "https://www.hellenicshippingnews.com/egypt-expands-port-capacity-as-global-shipping-giants-invest/"
+  },
+  "or_egypt": {
+   "name": "Hellenic Shipping News / Ocean-Rate (press release)",
+   "title": "Container prices into Egypt run up to 20 times export rates, carrier data shows",
+   "date": "14 Dec 2026",
+   "url": "https://www.hellenicshippingnews.com/container-prices-into-egypt-run-up-to-20-times-export-rates-carrier-data-shows/"
+  },
+  "st_wk49": {
+   "name": "STAT Times",
+   "title": "Global air cargo growth slows as rates remain elevated",
+   "date": "14 Dec 2026",
+   "url": "https://www.stattimes.com/air-cargo/global-air-cargo-growth-slows-as-rates-remain-elevated-12906494"
+  },
+  "acn_wk49": {
+   "name": "Air Cargo News",
+   "title": "Global air cargo volume growth slows as Asia-Europe trade slumps",
+   "date": "14 Dec 2026",
+   "url": "https://www.aircargonews.net/data/2026/12/global-air-cargo-volume-growth-slows-as-asia-europe-trade-slumps/"
+  },
+  "acn_peak": {
+   "name": "Air Cargo News",
+   "title": "Air cargo 2027 peak season comes to an end (the body says 2026)",
+   "date": "21 Dec 2026",
+   "url": "https://www.aircargonews.net/data/2026/12/air-cargo-2027-peak-season-comes-to-an-end/"
+  },
+  "acn_fuel": {
+   "name": "Air Cargo News",
+   "title": "Rates still on the rise despite declining jet fuel prices",
+   "date": "15 Dec 2026",
+   "url": "https://www.aircargonews.net/data/2026/12/rates-still-on-the-rise-despite-declining-jet-fuel-prices/"
+  },
+  "iata_fuel": {
+   "name": "IATA",
+   "title": "Jet Fuel Price Monitor (undated weekly reading)",
+   "date": "fetched 22 Dec 2026",
+   "url": "https://www.iata.org/en/publications/economics/fuel-monitor/"
+  },
+  "fw_freightos": {
+   "name": "FreightWaves",
+   "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
+   "date": "21 Dec 2026",
+   "url": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady"
+  },
+  "ls_triple": {
+   "name": "The Loadstar (feed excerpt)",
+   "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
+   "date": "17 Dec 2026",
+   "url": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze/"
+  },
+  "st_urc": {
+   "name": "STAT Times",
+   "title": "EgyptAir Cargo connects Urumqi and Cairo with new cargo service",
+   "date": "22 Dec 2026",
+   "url": "https://www.stattimes.com/latest-news/egyptair-cargo-connects-urumqi-and-cairo-with-new-cargo-service-12936216"
+  },
+  "acn_myf": {
+   "name": "Air Cargo News",
+   "title": "My Freighter signs commitment for five Boeing 777-8 freighters (incl. Cairo–Liège)",
+   "date": "14 Dec 2026",
+   "url": "https://www.aircargonews.net/freighter-operator/2026/12/my-freighter-signs-commitment-for-five-boeing-777-8-freighters/"
+  },
+  "acn_ek": {
+   "name": "Air Cargo News",
+   "title": "Emirates SkyCargo grows freighter network by 60% in 2026",
+   "date": "17 Dec 2026",
+   "url": "https://www.aircargonews.net/airlines/2026/12/emirates-skycargo-grows-freighter-network-by-60-in-2026/"
+  },
+  "eam_uae": {
+   "name": "EnterpriseAM UAE",
+   "title": "Emirati airlines are adding freighters to win back Asia-Europe transit cargo the war pushed elsewhere",
+   "date": "16 Dec 2026",
+   "url": "https://enterpriseam.com/uae/2026/12/16/emirati-airlines-are-adding-freighters-to-win-back-asia-europe-transit-cargo-the-war-pushed-elsewhere/"
+  },
+  "acn_bru": {
+   "name": "Air Cargo News",
+   "title": "Brussels Airport bucks the trend with cargo volumes on the rise",
+   "date": "15 Dec 2026",
+   "url": "https://www.aircargonews.net/cargo-airport/2026/12/brussels-airport-bucks-the-trend-with-cargo-volumes-on-the-rise/"
+  },
+  "acn_nbo": {
+   "name": "Air Cargo News",
+   "title": "DHL GF adds Nairobi-Liege airfreight service supporting perishables",
+   "date": "15 Dec 2026",
+   "url": "https://www.aircargonews.net/editorial/2026/12/dhl-gf-adds-nairobi-liege-airfreight-service-supporting-perishables/"
+  },
+  "fw_cbp": {
+   "name": "FreightWaves",
+   "title": "Customs brokers ask court to pause US crackdown on foreign importers",
+   "date": "14 Dec 2026",
+   "url": "https://www.freightwaves.com/news/customs-brokers-ask-court-to-pause-us-crackdown-on-foreign-importers"
+  },
+  "fw_ieepa": {
+   "name": "FreightWaves",
+   "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
+   "date": "21 Dec 2026",
+   "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+  },
+  "st_cap27": {
+   "name": "STAT Times",
+   "title": "Global air cargo capacity to outpace demand in 2027",
+   "date": "14 Dec 2026",
+   "url": "https://www.stattimes.com/air-cargo/air-cargo-capacity-to-outpace-demand-in-2027-12903395"
+  },
+  "acn_ana": {
+   "name": "Air Cargo News",
+   "title": "ANA Cargo suspends domestic cargo acceptance after cyber attack",
+   "date": "14 Dec 2026",
+   "url": "https://www.aircargonews.net/airlines/2026/12/ana-cargo-suspends-domestic-cargo-acceptance-after-cyber-attack/"
+  },
+  "acn_eat": {
+   "name": "Air Cargo News",
+   "title": "Pilot union announces warning strike at DHL airline EAT",
+   "date": "17 Dec 2026",
+   "url": "https://www.aircargonews.net/freighter-operator/2026/12/pilot-union-announces-warning-strike-at-dhl-airline-eat/"
+  },
+  "acn_euin": {
+   "name": "Air Cargo News",
+   "title": "Air cargo set to benefit from EU-India trade deal",
+   "date": "18 Dec 2026",
+   "url": "https://www.aircargonews.net/supply-chains/2026/12/air-cargo-set-to-benefit-from-eu-india-trade-deal/"
+  },
+  "fw_forto": {
+   "name": "FreightWaves",
+   "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+   "date": "17 Dec 2026",
+   "url": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency"
+  },
+  "fw_freja": {
+   "name": "FreightWaves",
+   "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
+   "date": "18 Dec 2026",
+   "url": "https://www.freightwaves.com/news/kuehnenagel-to-buy-nordic-motor-carrier-freja"
+  },
+  "acn_ups": {
+   "name": "Air Cargo News",
+   "title": "UPS orders Boeing 777Fs and 777-8Fs",
+   "date": "17 Dec 2026",
+   "url": "https://www.aircargonews.net/freighter-operator/2026/12/ups-orders-boeing-777fs-and-777-8fs/"
+  },
+  "acn_dsv": {
+   "name": "Air Cargo News",
+   "title": "DSV selects Air Atlanta for charter network",
+   "date": "21 Dec 2026",
+   "url": "https://www.aircargonews.net/freighter-operator/2026/12/dsv-selects-air-atlanta-for-charter-network/"
+  },
+  "imo_me": {
+   "name": "IMO",
+   "title": "Middle East: highlighted (confirmed) incidents, as at 21 December",
+   "date": "fetched 22 Dec 2026",
+   "url": "https://www.imo.org/en/mediacentre/hottopics/pages/middle-east-highlighted-incidents.aspx"
+  },
+  "gc_high": {
+   "name": "gCaptain",
+   "title": "Gulf Shipping Attacks Reach Wartime High",
+   "date": "18 Dec 2026",
+   "url": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+  },
+  "gc_three": {
+   "name": "gCaptain",
+   "title": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens",
+   "date": "21 Dec 2026",
+   "url": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/"
+  },
+  "mi_blockade": {
+   "name": "Marine Insight",
+   "title": "US Forces Divert 174 Commercial Ships And Disable 7 During Blockade Of Iran",
+   "date": "21 Dec 2026",
+   "url": "https://www.marineinsight.com/us-blockade-iran-174-ships-diverted/"
+  },
+  "gc_insure": {
+   "name": "gCaptain / Bloomberg",
+   "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+   "date": "18 Dec 2026",
+   "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
+  },
+  "gc_basra": {
+   "name": "gCaptain / Reuters",
+   "title": "Two Oil Tankers Struck By Drone At Iraq's Basra Ports",
+   "date": "20 Dec 2026",
+   "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+  },
+  "gc_qatar": {
+   "name": "gCaptain / Bloomberg",
+   "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
+   "date": "15 Dec 2026",
+   "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/"
+  },
+  "eam_mp18": {
+   "name": "EnterpriseAM MENA+",
+   "title": "Doha pushes for a comprehensive US-Iran deal even as Iran denies serious talks and tanker attacks mount",
+   "date": "18 Dec 2026",
+   "url": "https://enterpriseam.com/menaplus/2026/12/18/doha-pushes-for-a-comprehensive-us-iran-deal-even-as-iran-denies-serious-talks-and-tanker-attacks-mount/"
+  },
+  "eam_mp16": {
+   "name": "EnterpriseAM MENA+",
+   "title": "G20 closes as UN Secretary General vote draws near (incl. Iran's strike orders)",
+   "date": "16 Dec 2026",
+   "url": "https://enterpriseam.com/menaplus/2026/12/16/g20-closes-as-un-secretary-general-vote-draws-near/"
+  },
+  "mi_pgsa": {
+   "name": "Marine Insight",
+   "title": "Iran Announces 24-Month Hormuz Ban On Ships Calling At Israeli Ports From January 2027 · still in force",
+   "date": "12 Dec 2026",
+   "url": "https://www.marineinsight.com/hormuz-ban-israeli-ports/"
+  },
+  "gc_babylon": {
+   "name": "gCaptain / Reuters",
+   "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+   "date": "19 Dec 2026",
+   "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+  },
+  "gc_unlock": {
+   "name": "gCaptain / Bloomberg",
+   "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+   "date": "16 Dec 2026",
+   "url": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/"
+  },
+  "eam_nbe": {
+   "name": "EnterpriseAM",
+   "title": "NBE takes over Banque Misr's UAE branches a month after FinCEN warning",
+   "date": "21 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/21/nbe-takes-over-banque-misrs-uae-branches-a-month-after-fincen-warning/"
+  },
+  "eam_22": {
+   "name": "EnterpriseAM",
+   "title": "Edition of 22 December (Sisi–Eisenkot call; Gaza police; CBAM default values)",
+   "date": "22 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/22/735410/"
+  },
+  "gc_lilac": {
+   "name": "gCaptain",
+   "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+   "date": "16 Dec 2026",
+   "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+  },
+  "mi_jeddah": {
+   "name": "Marine Insight",
+   "title": "Ships Waiting Off Jeddah Port In Saudi Arabia Fall By About 40% After Houthi Threats",
+   "date": "18 Dec 2026",
+   "url": "https://www.marineinsight.com/jeddah-anchorage-ships-fall-houthi-threats/"
+  },
+  "gc_rasisa": {
+   "name": "gCaptain / Reuters",
+   "title": "Yemen's Houthis Threaten Saudi Ports After Ras Isa Operation",
+   "date": "19 Dec 2026",
+   "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+  },
+  "fr_mex": {
+   "name": "Federal Register (USTR)",
+   "title": "Notice of Determination in the Section 301 Investigation of Mexico (91 FR 83074)",
+   "date": "16 Dec 2026",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico"
+  },
+  "fr_batt": {
+   "name": "Federal Register (BIS)",
+   "title": "Request for Public Comments on Section 232 Investigation of Imports of Batteries and Their Derivatives",
+   "date": "16 Dec 2026",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+  },
+  "ustr_india": {
+   "name": "USTR",
+   "title": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+   "date": "14 Dec 2026",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+  },
+  "ustr_g20": {
+   "name": "USTR",
+   "title": "President Trump Delivers Lasting Wins for American Farmers, Workers and Businesses at the G20 Leaders' Summit",
+   "date": "16 Dec 2026",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit"
+  },
+  "fr_list": {
+   "name": "Federal Register",
+   "title": "Agency document search, 14–22 Dec: no extension of the China ship-fee pause or exclusions; no notice naming Egypt",
+   "date": "searched 22 Dec 2026",
+   "url": "https://www.federalregister.gov/api/v1/documents.json"
+  },
+  "fr_301_cn": {
+   "name": "Federal Register (USTR)",
+   "title": "Section 301 structural excess capacity: proposed action, China (91 FR 78284) · in force",
+   "date": "3 Dec 2026",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301"
+  },
+  "fr_portfee": {
+   "name": "Federal Register (USTR)",
+   "title": "Section 301 maritime action: fee suspension to 9 Jan (91 FR 72608) · rule still in force",
+   "date": "10 Nov 2026",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-of-modification-of-section-301-action-chinas-targeting-of-the-maritime-logistics-and"
+  },
+  "gc_truce": {
+   "name": "gCaptain / Reuters",
+   "title": "China Extends US Trade Truce by Two Months · still in force",
+   "date": "9 Nov 2026",
+   "url": "https://gcaptain.com/china-extends-us-trade-truce-by-two-months/"
+  },
+  "taxud_tpl": {
+   "name": "European Commission, DG TAXUD",
+   "title": "CBAM Operator's Emissions Report template is now available",
+   "date": "18 Dec 2026",
+   "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en"
+  },
+  "eam_scrap": {
+   "name": "EnterpriseAM",
+   "title": "EU clears us to keep importing its iron and steel scrap after its May 2027 waste export ban, but not non-ferrous metals",
+   "date": "17 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/17/eu-clears-us-to-keep-importing-its-iron-and-steel-scrap-after-its-may-2027-waste-export-ban-but-not-non-ferrous-metals/"
+  },
+  "gc_lngban": {
+   "name": "gCaptain / Bloomberg",
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+   "date": "18 Dec 2026",
+   "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/"
+  },
+  "gc_relist": {
+   "name": "gCaptain",
+   "title": "EU Reimposes Sanctions on Three LNG Tankers After Russian Gas Deliveries",
+   "date": "17 Dec 2026",
+   "url": "https://gcaptain.com/eu-reimposes-sanctions-on-three-lng-tankers-after-russian-gas-deliveries/"
+  },
+  "gc_skytruth": {
+   "name": "gCaptain",
+   "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
+   "date": "15 Dec 2026",
+   "url": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/"
+  },
+  "mi_sulina": {
+   "name": "Marine Insight",
+   "title": "Romania Blames Russia After Drone Strikes Hit 3 Merchant Ships Near Danube Mouth",
+   "date": "21 Dec 2026",
+   "url": "https://www.marineinsight.com/romania-russia-drone-strikes-merchant-ships-danube/"
+  },
+  "gc_sulina": {
+   "name": "gCaptain / Reuters",
+   "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+   "date": "19 Dec 2026",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
+  },
+  "gc_rusoil": {
+   "name": "gCaptain / Bloomberg",
+   "title": "Refinery Attacks Push Russia's Oil Output to 23-Year Low",
+   "date": "21 Dec 2026",
+   "url": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/"
+  },
+  "eam_mpc": {
+   "name": "EnterpriseAM",
+   "title": "CBE holds rates at 20%, saying October's preemptive hike keeps policy tight as the fuel increase feeds through",
+   "date": "20 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/20/cbe-holds-rates-at-20-saying-octobers-preemptive-hike-keeps-policy-tight-as-the-fuel-increase-feeds-through/"
+  },
+  "eam_0222": {
+   "name": "EnterpriseAM",
+   "title": "Egytrans Nosco to ask shareholders to vote on delisting (edition incl. GOEIC decree, CBAM and the calendar)",
+   "date": "22 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/22/egytrans-nosco-to-ask-shareholders-to-vote-on-delisting-once-africa-global-logistics-offer-succeeds/"
+  },
+  "zw_goeic": {
+   "name": "Zawya / Arab Finance",
+   "title": "Egypt amends registration rules for foreign companies exporting to local market",
+   "date": "21 Dec 2026",
+   "url": "https://www.zawya.com/en/economy/egypt-amends-registration-rules-for-foreign-companies-exporting-to-local-market-3085811"
+  },
+  "zw_g20": {
+   "name": "Zawya / Daily News Egypt",
+   "title": "Egypt's trade with G20 countries rises 24.2% to $98.9bln in 10M 2026",
+   "date": "15 Dec 2026",
+   "url": "https://www.zawya.com/en/economy/egypts-trade-with-g20-countries-rises-24.2-to-98.9bln-in-10m-2026-2942310"
+  },
+  "zw_agri": {
+   "name": "Zawya / Arab Finance",
+   "title": "Egypt's agricultural exports rise to $11.5bln in 2026",
+   "date": "16 Dec 2026",
+   "url": "https://www.zawya.com/en/economy/egypts-agricultural-exports-rise-to-11.5bln-in-2026-2942028"
+  },
+  "eam_saf": {
+   "name": "EnterpriseAM",
+   "title": "Egypt is expanding Safaga Port to give Upper Egypt's exporters a closer way out to sea",
+   "date": "16 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/16/egypt-is-expanding-safaga-port-to-give-upper-egypts-exporters-a-closer-way-out-to-sea/"
+  },
+  "zw_scz": {
+   "name": "Zawya / Arab Finance",
+   "title": "Egypt: SCZONE secures $18.43bln in investment contracts since July 2022",
+   "date": "16 Dec 2026",
+   "url": "https://www.zawya.com/en/business/transport-logistics/egypt-sczone-secures-18.43bln-in-investment-contracts-since-july-2022-2976715"
+  },
+  "eam_cln": {
+   "name": "EnterpriseAM",
+   "title": "Another battery plant comes to Sokhna, a USD 50 mn lithium-ion unit from India's CLN Energy",
+   "date": "15 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/15/another-battery-plant-comes-to-sokhna-a-usd-50-mn-lithium-ion-unit-from-indias-cln-energy/"
+  },
+  "eam_axle": {
+   "name": "EnterpriseAM",
+   "title": "Overloaded trucks to face new fees and fines to protect roads, but not yet",
+   "date": "14 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/14/overloaded-trucks-to-face-new-fees-and-fines-to-protect-roads-but-not-yet/"
+  },
+  "eam_agl": {
+   "name": "EnterpriseAM",
+   "title": "AGL files its Egytrans Nosco tender offer at EGP 12.25 a share, the top of its June range",
+   "date": "21 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/21/agl-files-its-egytrans-nosco-tender-offer-at-egp-12-25-a-share-the-top-of-its-june-range/"
+  },
+  "eam_afdb": {
+   "name": "EnterpriseAM",
+   "title": "AfDB approves USD 500 mn concessional loan for first phase of Egypt's budget support program",
+   "date": "20 Dec 2026",
+   "url": "https://enterpriseam.com/egypt/2026/12/20/afdb-approves-usd-500-mn-concessional-loan-for-first-phase-of-egypts-budget-support-program/"
+  },
+  "zw_eta": {
+   "name": "Zawya",
+   "title": "Taxpayers have until 31 December to apply for tax dispute settlements: Egypt's ETA",
+   "date": "14 Dec 2026",
+   "url": "https://www.zawya.com/en/economy/taxpayers-have-until-31-december-to-apply-for-tax-dispute-settlements-egypts-eta-2941080"
+  },
+  "zw_jazan": {
+   "name": "Zawya / Reuters",
+   "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+   "date": "21 Dec 2026",
+   "url": "https://www.zawya.com/en/world/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port-3085827"
+  },
+  "zw_rsx": {
+   "name": "Zawya",
+   "title": "Jeddah Islamic Port adds 7,000-TEU shipping service linking Saudi Arabia with China and Egypt",
+   "date": "17 Dec 2026",
+   "url": "https://www.zawya.com/en/business/industry/jeddah-islamic-port-adds-7000-teu-shipping-service-linking-saudi-arabia-with-china-and-egypt-2996729"
+  },
+  "zw_libya": {
+   "name": "Zawya / Reuters",
+   "title": "Libya faces import-financing squeeze after US suspends central bank transfers",
+   "date": "18 Dec 2026",
+   "url": "https://www.zawya.com/en/economy/banking-and-insurance/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-3061709"
+  },
+  "zw_imsbc": {
+   "name": "Zawya / OBT (press release)",
+   "title": "Mineral exporters have less than three weeks to get cargo paperwork ready for new IMSBC rules",
+   "date": "14 Dec 2026",
+   "url": "https://www.zawya.com/en/press-release/research-studies/mineral-exporters-have-less-than-three-weeks-to-get-cargo-paperwork-ready-for-new-imsbc-rules-2941775"
+  }
+ },
+ "disclaimer": "The Rockit Manifest is published every Monday by Rockit Transport Services & Logistics (RTSL), Egypt. Figures come from the named public sources on the dates shown and may change. They are not a quotation or offer. Regulatory notes are summaries, not legal advice. © 2026 RTSL.",
+ "cover": {
+  "kicker": "Cover story · Asia → Egypt rates",
+  "headline": "January opens at $8,100.",
+  "deck": "Asia–Mediterranean spot rates jumped 15% and carriers published January tariffs above them. Suez revenue doubled, a tanker was sunk off Djibouti, the Gulf had its worst week of the war, and the Central Bank held rates. Sixteen pages on what that means for cargo that touches Egypt.",
+  "standfirst": "MSC's Far East–East Med tariff goes to $8,100 per 40ft on 1 January and CMA CGM's to $8,700, after Drewry's Shanghai–Genoa rate rose 15% to $6,670. The Suez Canal earned $373m in the first half of December, twice last year's figure. In Cairo, the Central Bank kept its deposit rate at 20%.",
+  "src": [
+   "cn_msc_jan",
+   "cn_cma_jan",
+   "drewry",
+   "cn_sca",
+   "eam_mpc"
+  ],
+  "contents": [
+   {
+    "p": "02",
+    "sec": "The briefing",
+    "what": "60 seconds · market dashboard"
+   },
+   {
+    "p": "03",
+    "sec": "Ocean freight",
+    "what": "Genoa +15% · January tariffs"
+   },
+   {
+    "p": "04",
+    "sec": "Suez, Red Sea & Hormuz",
+    "what": "revenue doubles · Djibouti"
+   },
+   {
+    "p": "05",
+    "sec": "Carriers & costs",
+    "what": "2027 oversupply · reliability"
+   },
+   {
+    "p": "06",
+    "sec": "Air cargo",
+    "what": "the peak ends · Urumqi–Cairo"
+   },
+   {
+    "p": "07",
+    "sec": "The logistics business",
+    "what": "Forto · EU–India · deals"
+   },
+   {
+    "p": "08",
+    "sec": "Geopolitics & trade policy",
+    "what": "no deal in the Gulf"
+   },
+   {
+    "p": "09",
+    "sec": "War, sanctions & trade rules",
+    "what": "insurance · Black Sea"
+   },
+   {
+    "p": "10",
+    "sec": "Egypt desk",
+    "what": "rates held · importer register"
+   },
+   {
+    "p": "11",
+    "sec": "Egypt & the region",
+    "what": "Sokhna · inland rates · Libya"
+   },
+   {
+    "p": "12",
+    "sec": "The toolkit",
+    "what": "your landed cost, line by line"
+   },
+   {
+    "p": "13",
+    "sec": "Calendar & glossary",
+    "what": "dates to diarise"
+   },
+   {
+    "p": "14",
+    "sec": "Sources",
+    "what": "every figure, footnoted (pp. 14–15)"
+   },
+   {
+    "p": "16",
+    "sec": "About Rockit",
+    "what": "services · offices · tools"
+   }
+  ],
+  "status_asof": "as reported 14–22 Dec 2026",
+  "status": [
+   {
+    "name": "Suez Canal",
+    "state": "open",
+    "label": "Recovering",
+    "note": "726 transits on 1–15 Dec; revenue doubled on last year.",
+    "src": [
+     "cn_sca"
+    ]
+   },
+   {
+    "name": "Bab el-Mandeb",
+    "state": "restricted",
+    "label": "Attack",
+    "note": "Tanker sunk off Djibouti, 16 Dec; attacker unconfirmed.",
+    "src": [
+     "gc_lilac"
+    ]
+   },
+   {
+    "name": "Saudi Red Sea ports",
+    "state": "partial",
+    "label": "Under fire",
+    "note": "Jazan pier hit 20 Dec; Houthis tell ships to leave.",
+    "src": [
+     "zw_jazan",
+     "gc_rasisa"
+    ]
+   },
+   {
+    "name": "Strait of Hormuz",
+    "state": "restricted",
+    "label": "Severe",
+    "note": "15 ships struck 12–18 Dec, a wartime high.",
+    "src": [
+     "gc_high"
+    ]
+   },
+   {
+    "name": "East Med & Israel calls",
+    "state": "partial",
+    "label": "1 Jan rule",
+    "note": "Iran's ban on ships that call at Israel stands as announced.",
+    "src": [
+     "mi_pgsa"
+    ]
+   }
+  ],
+  "numbers": [
+   {
+    "value": "$6,670",
+    "label": "Shanghai → Genoa, 40ft (+15%)",
+    "src": [
+     "drewry"
+    ]
+   },
+   {
+    "value": "$8,100",
+    "label": "MSC Far East → East Med, from 1 Jan",
+    "src": [
+     "cn_msc_jan"
+    ]
+   },
+   {
+    "value": "$373m",
+    "label": "Suez revenue, 1–15 Dec (+100.5%)",
+    "src": [
+     "cn_sca"
+    ]
+   },
+   {
+    "value": "175",
+    "label": "Gulf shipping incidents (IMO)",
+    "src": [
+     "imo_me"
+    ]
+   },
+   {
+    "value": "20%",
+    "label": "CBE deposit rate, held 17 Dec",
+    "src": [
+     "eam_mpc"
+    ]
+   }
+  ]
+ },
+ "pages": [
+  {
+   "section": "The briefing",
+   "title": "The briefing",
+   "label": "If you read one page, read this",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1.22fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "kicker",
+        "text": "From the desk"
+       },
+       {
+        "k": "p",
+        "text": "Welcome to Voyage 006 of *The Rockit Manifest*, dated Monday 21 December and sent a day late; it covers pages we read up to 22 December. Last week we promised four follow-ups. The Central Bank: it held rates on 17 December. Asia–Med past $7,000: yes, at $7,406 on the Freightos index. Carriers and Iran's rule on ships that call at Israel: no carrier statement on any page we could read. Egypt's 2026 export figures: not yet published.",
+        "src": null,
+        "cls": "drop"
+       },
+       {
+        "k": "p",
+        "text": "Every figure is footnoted to the page we read it on. Where a claim comes from one side of a conflict, we say so. *Why it matters* and *Rockit's read* are our analysis, kept apart from the reporting. — **The Rockit desk, Cairo**",
+        "src": null,
+        "cls": ""
+       },
+       {
+        "k": "kicker",
+        "text": "The week in 60 seconds"
+       },
+       {
+        "k": "ticks",
+        "items": [
+         "**Ocean:** Drewry Shanghai–Genoa +15% to $6,670 per 40ft; the Freightos Asia–Med index at $7,406. Xeneta published no update.",
+         "**January:** MSC's Far East–East Med tariff goes to $8,100 per 40ft on 1 January, CMA CGM's to $8,700; both expire by 14 January.",
+         "**Suez:** 726 transits and $373m of revenue on 1–15 December, double last year; half of container crossings now use the canal.",
+         "**Red Sea:** a tanker was sunk off Djibouti on 16 December, attacker unconfirmed; the Houthis told ships to leave Saudi Red Sea ports.",
+         "**Hormuz:** 15 ships struck on 12–18 December, the most of the war; war-risk cover is about 7% of a ship's value.",
+         "**Air:** the peak is over, with volumes down 2% in a week; jet fuel fell 9.5%; EgyptAir Cargo launched Urumqi–Cairo.",
+         "**Egypt:** the Central Bank held its deposit rate at 20%; the pound averaged EGP 54.20 per dollar; the next meeting is 28 January.",
+         "**Customs:** importers of licensed brands can now join the GOEIC register, with approval deemed after five business days."
+        ],
+        "srcs": [
+         [
+          "drewry",
+          "baltic"
+         ],
+         [
+          "cn_msc_jan",
+          "cn_cma_jan"
+         ],
+         [
+          "cn_sca",
+          "ww_suez"
+         ],
+         [
+          "gc_lilac",
+          "gc_rasisa"
+         ],
+         [
+          "gc_high",
+          "gc_insure"
+         ],
+         [
+          "acn_peak",
+          "iata_fuel",
+          "st_urc"
+         ],
+         [
+          "eam_mpc"
+         ],
+         [
+          "zw_goeic",
+          "eam_0222"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "box",
+        "kicker": "Rockit's read",
+        "title": "Three moves for this week",
+        "blocks": [
+         {
+          "k": "ticks",
+          "items": [
+           "**Importing from Asia?** For Ramadan stock, book by mid-January. Get the validity dates of any January quote in writing: the published tariffs expire on 14 January.",
+           "**Moving cargo inside Egypt?** Maersk will raise inland rates retroactively from 9 December. Ask every carrier and haulier for the new rate card, and keep accruals open.",
+           "**Exporting steel to the EU, or anything to Libya?** Agree who files actual carbon data before 1 January. For Libyan buyers, ask for cash in advance or a letter of credit confirmed outside Libya."
+          ]
+         }
+        ]
+       },
+       {
+        "k": "space",
+        "mm": 4
+       },
+       {
+        "k": "panel",
+        "kicker": "How to read this issue",
+        "blocks": [
+         {
+          "k": "p",
+          "text": "Small gold numbers after a sentence point to the numbered source list on pages 14–15. Spot indices are market averages, not quotations. Tariffs (FAK) are carriers' published base rates, before local charges.",
+          "src": null,
+          "cls": ""
+         },
+         {
+          "k": "p",
+          "text": "Dashboard colours show cost to you: red costs you more, green costs you less, grey is context.",
+          "src": null,
+          "cls": ""
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "rule"
+    },
+    {
+     "k": "kicker",
+     "text": "Market dashboard · latest readings"
+    },
+    {
+     "k": "tiles",
+     "cols": 4,
+     "items": [
+      {
+       "value": "$4,609",
+       "label": "Drewry WCI composite, per 40ft",
+       "delta": "▲ 6% w/w",
+       "dir": "up",
+       "asof": "17 Dec",
+       "src": [
+        "drewry"
+       ]
+      },
+      {
+       "value": "$6,670",
+       "label": "Drewry Shanghai → Genoa, per 40ft",
+       "delta": "▲ 15% w/w",
+       "dir": "up",
+       "asof": "17 Dec",
+       "src": [
+        "drewry"
+       ]
+      },
+      {
+       "value": "$7,406",
+       "label": "Freightos FBX13 Asia → Med, per 40ft",
+       "delta": "▲ $332 w/w",
+       "dir": "up",
+       "asof": "Baltic Exchange, week 51",
+       "src": [
+        "baltic"
+       ]
+      },
+      {
+       "value": "$785.50",
+       "label": "VLSFO per tonne, Global 20 Ports average",
+       "delta": "▼ $3.50 since 11 Dec",
+       "dir": "down",
+       "asof": "21 Dec",
+       "src": [
+        "sb_prices"
+       ]
+      },
+      {
+       "value": "$4.22/kg",
+       "label": "Worldwide air spot rate (WorldACD)",
+       "delta": "▲ 1% w/w · +37% y/y",
+       "dir": "up",
+       "asof": "week to 6 Dec",
+       "src": [
+        "st_wk49"
+       ]
+      },
+      {
+       "value": "20%",
+       "label": "CBE overnight deposit rate, held on 17 December",
+       "dir": "flat",
+       "asof": "CBE via EnterpriseAM",
+       "src": [
+        "eam_mpc"
+       ]
+      },
+      {
+       "value": "726",
+       "label": "Suez transits, 1–15 Dec, all ship types",
+       "delta": "▲ 36.7% y/y",
+       "dir": "flat",
+       "asof": "SCA via Container News",
+       "src": [
+        "cn_sca"
+       ]
+      },
+      {
+       "value": "54.20",
+       "label": "EGP per USD, CBE average market rate (sell)",
+       "dir": "flat",
+       "asof": "17 Dec, via EnterpriseAM",
+       "src": [
+        "eam_mpc"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Ocean freight",
+   "title": "Ocean freight",
+   "label": "Genoa +15% · January tariffs from $8,100",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1.18fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "lead",
+        "kicker": "Lead · Asia → Mediterranean",
+        "head": "Genoa jumps 15%, and January is already priced higher",
+        "deck": "The mid-December surcharges landed in the indices. Two carriers have now published East Med tariffs for 1 to 14 January, at $8,100 and $8,700 per 40ft.",
+        "text": [
+         "Drewry's World Container Index rose 6% to $4,609 per 40ft on 17 December, its highest since July. Shanghai–Genoa, Drewry's closest proxy for Egypt's Mediterranean ports, rose 15% to $6,670 “following the implementation of carrier surcharges”; it is up 50% in four weeks (our arithmetic). Shanghai–Rotterdam also rose 15%, to $4,869. Because carriers “have announced higher FAK rates and PSS for January”, Drewry “expects rates to increase further in the coming weeks”.",
+         "Freightos put Asia–Mediterranean rates up 6% to “more than $7,000” on 15 December, up 60% since mid-November; the Baltic Exchange's week-51 report gives $7,406. Freightos says the rises “may have been supported more by congestion and capacity reductions than demand increases so far”. Xeneta published no weekly update this week; its last Far East–Med reading is $6,246, from 10 December."
+        ],
+        "src": [
+         "drewry",
+         "drewry_prev",
+         "freightos",
+         "baltic"
+        ],
+        "why": "MSC's January East Med tariff is about $1,400 above Drewry's Genoa reading and CMA CGM's about $2,000 above it (our arithmetic). Both expire by 14 January, so another revision is due just before the Lunar New Year cut-off. Get the validity dates of any quote in writing."
+       }
+      ],
+      [
+       {
+        "k": "chart",
+        "type": "hbar",
+        "width_mm": 66,
+        "max": 9800,
+        "prefix": "$",
+        "sub": "US$ per 40ft · Asia → Egypt / East Med",
+        "title": "Market vs January tariff",
+        "legend": [
+         [
+          "spot",
+          "Spot index (market average)"
+         ],
+         [
+          "gold",
+          "Published tariff (FAK)"
+         ]
+        ],
+        "rows": [
+         [
+          "Drewry · Shanghai → Genoa · 17 Dec",
+          6670,
+          "spot"
+         ],
+         [
+          "FBX13 · Asia → Med · week 51",
+          7406,
+          "spot"
+         ],
+         [
+          "MSC FAK · Far East → E. Med · 1–14 Jan",
+          8100,
+          "gold"
+         ],
+         [
+          "CMA CGM FAK · Asia → E. Med · 1–14 Jan",
+          8700,
+          "gold"
+         ]
+        ],
+        "note": "Spot = market averages. FAK = published base tariff; MSC's piracy-risk, Suez and carbon surcharges come on top.",
+        "src": [
+         "drewry",
+         "baltic",
+         "cn_msc_jan",
+         "cn_cma_jan"
+        ]
+       },
+       {
+        "k": "chart",
+        "type": "hbar",
+        "width_mm": 66,
+        "max": 7400,
+        "prefix": "$",
+        "sub": "Drewry WCI · Shanghai → Genoa · US$ per 40ft",
+        "title": "Up 50% in four weeks",
+        "rows": [
+         [
+          "19 Nov",
+          4436,
+          "spot"
+         ],
+         [
+          "26 Nov",
+          4802,
+          "spot"
+         ],
+         [
+          "3 Dec",
+          5577,
+          "spot"
+         ],
+         [
+          "10 Dec",
+          5793,
+          "spot"
+         ],
+         [
+          "17 Dec",
+          6670,
+          "gold"
+         ]
+        ],
+        "note": "Genoa's premium over Rotterdam widened to $1,801 from $1,549 a week earlier (our arithmetic).",
+        "src": [
+         "drewry",
+         "drewry_prev"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "space",
+     "mm": 4
+    },
+    {
+     "k": "table",
+     "caption": "Rate actions to Egypt and the Med · as announced",
+     "head": [
+      "Carrier",
+      "Trade",
+      "Charge",
+      "Amount (20' / 40')",
+      "Effective"
+     ],
+     "num_cols": [
+      3
+     ],
+     "rows": [
+      {
+       "cells": [
+        "MSC",
+        "Far East → East Med",
+        "FAK",
+        "$5,900 / $8,100",
+        "1–14 Jan"
+       ],
+       "src": [
+        "cn_msc_jan"
+       ]
+      },
+      {
+       "cells": [
+        "CMA CGM",
+        "Asia → East Med",
+        "FAK",
+        "$7,000 / $8,700",
+        "1–14 Jan"
+       ],
+       "src": [
+        "cn_cma_jan"
+       ]
+      },
+      {
+       "cells": [
+        "CMA CGM",
+        "Asia → North Africa",
+        "FAK",
+        "$7,700 / $10,600",
+        "1–14 Jan"
+       ],
+       "src": [
+        "cn_cma_jan"
+       ]
+      },
+      {
+       "cells": [
+        "CMA CGM",
+        "India, Pakistan, Sri Lanka → Med",
+        "FAK increase",
+        "+$500 per container",
+        "7 Jan"
+       ],
+       "src": [
+        "cn_cma_isc"
+       ]
+      },
+      {
+       "cells": [
+        "Hapag-Lloyd",
+        "India, Colombo, Chittagong → Europe, Med",
+        "Rate increase",
+        "+$1,000 per container",
+        "15 Jan"
+       ],
+       "src": [
+        "cn_hl_isc"
+       ]
+      },
+      {
+       "cells": [
+        "Maersk",
+        "Far East → North Europe",
+        "Peak season surcharge",
+        "$1,000 / $2,000",
+        "1 Jan"
+       ],
+       "src": [
+        "cn_maersk_ne"
+       ]
+      }
+     ],
+     "note": "As reported by Container News; carriers' own notices could not be read. MSC's rates include its January fuel surcharge. We found no January Asia–Med notice from Maersk, Hapag-Lloyd, ONE, Evergreen or COSCO."
+    },
+    {
+     "k": "kicker",
+     "text": "Around the market · latest readings"
+    },
+    {
+     "k": "tiles",
+     "cols": 4,
+     "items": [
+      {
+       "value": "$4,609",
+       "label": "Drewry WCI composite, highest since July",
+       "delta": "▲ 6% w/w",
+       "dir": "up",
+       "asof": "17 Dec",
+       "src": [
+        "drewry"
+       ]
+      },
+      {
+       "value": "$4,869",
+       "label": "Shanghai → Rotterdam, Drewry",
+       "delta": "▲ 15% w/w",
+       "dir": "up",
+       "asof": "17 Dec",
+       "src": [
+        "drewry"
+       ]
+      },
+      {
+       "value": "+60%",
+       "label": "China → Med spot since 1 October (North Europe +14%)",
+       "dir": "up",
+       "asof": "Xeneta, 14 Dec",
+       "src": [
+        "xen_out"
+       ]
+      },
+      {
+       "value": "$6,316",
+       "label": "Shanghai → Los Angeles, Drewry",
+       "delta": "▼ 3% w/w",
+       "dir": "down",
+       "asof": "17 Dec",
+       "src": [
+        "drewry"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Suez, Red Sea & Hormuz",
+   "title": "Suez, Red Sea & Hormuz",
+   "label": "Canal revenue doubles · Djibouti",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1.2fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "lead",
+        "kicker": "The canal and its southern gate",
+        "head": "Suez revenue doubles, then a tanker is sunk off Djibouti",
+        "deck": "Half of container ships' Asia–Europe crossings now go through the canal. On 16 December a tanker was hit near Bab el-Mandeb, and the Houthis again told ships to leave Saudi Red Sea ports.",
+        "text": [
+         "The Suez Canal Authority's chairman said 726 ships transited on 1–15 December, 36.7% more than a year earlier, earning $373m (+100.5%), Container News reports. Windward's tracking shows container ships used Suez for 50% of their Suez-or-Cape crossings in the two weeks to 6 December, up from 29% in September.",
+         "On 16 December a tanker was struck by a projectile about 33 nautical miles north-east of Djibouti; UKMTO reported “multiple casualties and the tanker being sunk”. Security firm Vanguard named it as the *Lilac*. Accounts of the missing differ. No one has claimed the attack. On 19 December the Houthis' spokesman urged shipping companies to “immediately evacuate their ships” from Saudi Red Sea ports. Ships waiting off Jeddah fell about 40%, Windward says, while the port kept working."
+        ],
+        "src": [
+         "cn_sca",
+         "ww_suez",
+         "gc_lilac",
+         "gc_rasisa",
+         "mi_jeddah"
+        ],
+        "why": "One sinking does not reverse the canal's recovery, but it gives carriers and insurers a reason to slow it. Several China–Sokhna services call Jeddah first: check the war-risk and deviation clauses on those bookings, and ask each carrier whether a sailing goes via Suez or the Cape."
+       }
+      ],
+      [
+       {
+        "k": "chart",
+        "type": "vbar",
+        "width_mm": 70,
+        "height_mm": 24,
+        "min": 0,
+        "max": 60,
+        "suffix": "%",
+        "dp": 0,
+        "kind": "gold",
+        "sub": "Windward · Suez share of container ships' Suez + Cape crossings",
+        "title": "Half of crossings now use Suez",
+        "rows": [
+         [
+          "Sep",
+          29
+         ],
+         [
+          "Oct",
+          37
+         ],
+         [
+          "Nov",
+          47
+         ],
+         [
+          "To 6 Dec",
+          50
+         ]
+        ],
+        "note": "Windward's own counts. Most East Asian lines stayed on the Cape route.",
+        "src": [
+         "ww_suez"
+        ]
+       },
+       {
+        "k": "tiles",
+        "cols": 2,
+        "items": [
+         {
+          "value": "726",
+          "label": "Suez transits, 1–15 Dec, all ship types (+36.7%)",
+          "asof": "SCA via Container News",
+          "src": [
+           "cn_sca"
+          ]
+         },
+         {
+          "value": "$373m",
+          "label": "canal revenue, 1–15 Dec (+100.5% y/y)",
+          "asof": "SCA via Container News",
+          "src": [
+           "cn_sca"
+          ]
+         },
+         {
+          "value": "~11 days",
+          "label": "saved by a Suez passage against the Cape route",
+          "asof": "Windward",
+          "src": [
+           "ww_suez"
+          ]
+         },
+         {
+          "value": "19",
+          "label": "ships at Jeddah anchorage on 15 Dec; normal is 25–38",
+          "asof": "Windward",
+          "src": [
+           "mi_jeddah"
+          ]
+         }
+        ]
+       },
+       {
+        "k": "box",
+        "kicker": "2027 networks",
+        "title": "Damietta and Sokhna on Premier's map",
+        "blocks": [
+         {
+          "k": "p",
+          "text": "HMM and Yang Ming published 2027 networks routed via Suez, to start in April–May: Damietta is on five loops and Sokhna on two, and the carriers keep the option to re-route. Gemini's redesigned network follows Lunar New Year; its Egypt calls are not yet published.",
+          "src": [
+           "cn_premier",
+           "maersk_gem"
+          ],
+          "cls": ""
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "rule"
+    },
+    {
+     "k": "h",
+     "text": "Hormuz: the worst week of the war for ships"
+    },
+    {
+     "k": "flow",
+     "n": 2,
+     "blocks": [
+      {
+       "k": "p",
+       "text": "Fifteen ships were struck in the Gulf from 12 to 18 December, seven of them on 16 December, the most in one day this year, Orbital Risk Intelligence counts. The attacks reached Iraq's Basra loading area and waters off Saudi Arabia. Three more ships were hit on 20–21 December, one off Sohar in Oman. The IMO now lists 175 confirmed incidents and 30 seafarers killed. The naval centre JMIC keeps the threat level at SEVERE; UKMTO puts traffic about 80% below pre-war levels.",
+       "src": [
+        "gc_high",
+        "gc_three",
+        "imo_me"
+       ],
+       "cls": ""
+      },
+      {
+       "k": "tiles",
+       "cols": 2,
+       "items": [
+        {
+         "value": "175",
+         "label": "confirmed incidents in the region; 30 seafarers killed",
+         "asof": "IMO, 21 Dec",
+         "src": [
+          "imo_me"
+         ]
+        },
+        {
+         "value": "~33 / day",
+         "label": "US-assisted transits, 17–19 Dec",
+         "asof": "NCAGS via gCaptain",
+         "src": [
+          "gc_three"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "p",
+       "text": "For containers, Xeneta says Jebel Ali's scheduled capacity is 97% below its pre-war level. In November ships waited on average 4.0 days at Fujairah, 4.4 at Sohar and 2.3 at Khor Fakkan.",
+       "src": [
+        "xen_out",
+        "xen_srs"
+       ],
+       "cls": ""
+      },
+      {
+       "k": "html",
+       "html": "<div class=\"why\"><b>Why it matters</b>Every UAE east-coast and Omani gateway that Egypt–Gulf cargo uses to avoid the Strait is now congested and inside the attack zone. Allow four days or more of port waiting, expect war-risk surcharges to rise in January, and keep the Saudi Red Sea landbridge as the alternative, with its own risk at Jeddah.</div>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Carriers & costs",
+   "title": "Carriers & costs",
+   "label": "2027 oversupply · reliability · fuel flat",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "brief",
+        "tag": "Capacity",
+        "head": "The forecasts agree: too many ships in 2027",
+        "text": [
+         "BIMCO expects the container fleet to grow 6.5–7.5% in 2027 while demand for ships falls 1–3%, because voyages shorten as lines return to Suez. The orderbook is a record 15.9m TEU, 46% of the fleet. Xeneta forecasts spot rates 30% below, and long-term rates 5% below, their third-quarter 2026 levels."
+        ],
+        "src": [
+         "cn_bimco",
+         "xen_out"
+        ],
+        "why": "Expect lower but more volatile Asia–Egypt rates after Lunar New Year, with blank sailings rather than steady falls."
+       },
+       {
+        "k": "chart",
+        "type": "vbar",
+        "width_mm": 76,
+        "height_mm": 34,
+        "min": 0,
+        "max": 26,
+        "suffix": "%",
+        "dp": 0,
+        "kind": "gold",
+        "sub": "Xeneta · share of ships arriving on time, November",
+        "title": "One Asia–Europe ship in 25 is on time",
+        "rows": [
+         [
+          "Global",
+          22
+         ],
+         [
+          "Far East–Europe",
+          4
+         ],
+         [
+          "Gemini",
+          2
+         ],
+         [
+          "Premier",
+          5
+         ]
+        ],
+        "note": "Gemini and Premier figures are for Far East–Europe; Gemini was at 53% in July. Average delay on the lane: 7.5 days.",
+        "src": [
+         "xen_srs"
+        ]
+       },
+       {
+        "k": "brief",
+        "tag": "Fuel",
+        "head": "Fuel is flat, surcharges are not",
+        "text": [
+         "VLSFO averaged $785.50 a tonne across Ship & Bunker's Global 20 Ports on 21 December, $3.50 less than on 11 December. Brent rose about $4 to $88.59 a barrel. MSC's fuel surcharge for January rises to $311 per TEU from $304, and ONE revises its emergency fuel surcharge from 15 January."
+        ],
+        "src": [
+         "sb_prices",
+         "sb_prev",
+         "cn_msc_jan",
+         "cn_one_efs"
+        ],
+        "why": "Ask each carrier which fuel index and time lag its surcharge follows before you accept first-quarter levels."
+       }
+      ],
+      [
+       {
+        "k": "chart",
+        "type": "hbar",
+        "width_mm": 76,
+        "max": 1000,
+        "prefix": "$",
+        "dp": 2,
+        "sub": "Ship & Bunker · VLSFO, US$ per tonne · 21 Dec",
+        "title": "What a tonne of fuel costs now",
+        "rows": [
+         [
+          "Global 20 Ports · 11 Dec",
+          789.0,
+          "spot"
+         ],
+         [
+          "Global 20 Ports · 21 Dec",
+          785.5,
+          "gold"
+         ],
+         [
+          "Fujairah",
+          786.0,
+          "spot"
+         ],
+         [
+          "Singapore",
+          775.5,
+          "spot"
+         ],
+         [
+          "Piraeus",
+          738.0,
+          "spot"
+         ],
+         [
+          "Rotterdam",
+          632.0,
+          "spot"
+         ]
+        ],
+        "note": "MGO averaged $1,203 per tonne on 21 December, down $10.50 since 11 December.",
+        "src": [
+         "sb_prices",
+         "sb_prev"
+        ]
+       },
+       {
+        "k": "brief",
+        "tag": "Lunar New Year",
+        "head": "The real deadline is mid-January",
+        "text": [
+         "Chinese New Year starts on 6 February. Freightos says the “real Chinese New Year deadline is mid-January”. Drewry expects 7% of East–West sailings to be cancelled between 21 December and 24 January, and counts one Asia–Europe blank sailing next week, down from three this week."
+        ],
+        "src": [
+         "freightos",
+         "drewry_cst",
+         "drewry"
+        ],
+        "why": "For Ramadan stock, book Asian cargo by mid-January, at tariffs that expire on 14 January."
+       },
+       {
+        "k": "brief",
+        "tag": "Contracts",
+        "head": "Name the string, link to an index",
+        "text": [
+         "Xeneta advises 2027 buyers to use index-linked contracts on big lanes and to name the service, because “a Cape routing adds about a week compared with Suez”. It quotes Hapag-Lloyd's chief executive: fixed twelve-month contracts “are not always the best solution”. Scheduled Suez transits are 8.8 days shorter than the Cape, but delays absorb most of the gain."
+        ],
+        "src": [
+         "xen_con",
+         "xen_srs"
+        ],
+        "why": "Plan on sailed transit times, keep free time at destination, and cap mid-contract surcharges where you can."
+       }
+      ]
+     ]
+    },
+    {
+     "k": "space",
+     "mm": 2
+    },
+    {
+     "k": "kicker",
+     "text": "Capacity and cost · four readings"
+    },
+    {
+     "k": "tiles",
+     "cols": 4,
+     "items": [
+      {
+       "value": "7%",
+       "label": "East–West sailings cancelled, 21 Dec–24 Jan",
+       "asof": "Drewry, 18 Dec",
+       "src": [
+        "drewry_cst"
+       ]
+      },
+      {
+       "value": "15.9m TEU",
+       "label": "container-ship orderbook, a record (46% of fleet)",
+       "asof": "BIMCO",
+       "src": [
+        "cn_bimco"
+       ]
+      },
+      {
+       "value": "$785.50",
+       "label": "VLSFO per tonne, Global 20 Ports",
+       "delta": "▼ $3.50 since 11 Dec",
+       "dir": "down",
+       "asof": "21 Dec",
+       "src": [
+        "sb_prices"
+       ]
+      },
+      {
+       "value": "−30%",
+       "label": "Xeneta's 2027 spot forecast vs Q3 2026",
+       "dir": "flat",
+       "asof": "Xeneta, 14 Dec",
+       "src": [
+        "xen_out"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Air cargo",
+   "title": "Air cargo",
+   "label": "The peak ends · fuel falls · Urumqi–Cairo",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1.2fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "lead",
+        "kicker": "Air freight",
+        "head": "The peak is over. The prices are not.",
+        "deck": "Volumes fell in the week to 13 December and WorldACD called the end of the season. Rates still rose, even as jet fuel dropped almost a tenth in a week.",
+        "text": [
+         "WorldACD says the 2026 peak season “has come to an end”: volumes fell 2% in the week to 13 December, with every origin region down except North America. A week earlier the worldwide spot rate was $4.22 per kg, 37% above last year, and spot rates out of the Middle East and South Asia were 70% higher. For the full year WorldACD puts tonnage up 5% and rates up 24%, “driven by the crisis in the Arabian Gulf”.",
+         "TAC Index's Baltic Air Freight Index rose 3.3% in the week to 14 December, Air Cargo News reports, while IATA's monitor shows jet fuel down 9.5% in a week to $130.86 a barrel, 18.5% below a month earlier. For 2027, Freightos expects air rates to “look much like 2026” while the Strait of Hormuz stays closed."
+        ],
+        "src": [
+         "acn_peak",
+         "st_wk49",
+         "acn_wk49",
+         "acn_fuel",
+         "iata_fuel",
+         "fw_freightos"
+        ],
+        "why": "Fuel is almost a fifth cheaper than a month ago and all-in rates are still rising. Ask airlines and their agents for fuel-surcharge cuts on Cairo lanes now. WorldACD warns it “may be premature” to budget for lower rates in 2027."
+       },
+       {
+        "k": "box",
+        "kicker": "From Cairo",
+        "title": "A cargo link to Urumqi, and a weekly Liège freighter",
+        "blocks": [
+         {
+          "k": "p",
+          "text": "EgyptAir Cargo has launched a regular cargo service between Urumqi and Cairo, STAT Times reports from an announcement by China's ambassador; the start date, aircraft and frequency have not been disclosed. My Freighter began weekly Cairo–Liège freighter flights this month.",
+          "src": [
+           "st_urc",
+           "acn_myf"
+          ],
+          "cls": ""
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "chart",
+        "type": "hbar",
+        "width_mm": 76,
+        "max": 10,
+        "prefix": "$",
+        "suffix": "/kg",
+        "dp": 2,
+        "sub": "WorldACD · spot rates, US$ per kg · week to 6 Dec",
+        "title": "What a kilo costs to fly",
+        "rows": [
+         [
+          "Japan → US",
+          8.99,
+          "spot"
+         ],
+         [
+          "Asia Pacific → US",
+          8.21,
+          "spot"
+         ],
+         [
+          "Asia Pacific → Europe",
+          5.42,
+          "spot"
+         ],
+         [
+          "Worldwide",
+          4.22,
+          "gold"
+         ]
+        ],
+        "note": "Asia Pacific–Europe fell 1% in the week, its first fall since August; tonnage on the lane was 19% below last year.",
+        "src": [
+         "st_wk49",
+         "acn_wk49"
+        ]
+       },
+       {
+        "k": "tiles",
+        "cols": 2,
+        "items": [
+         {
+          "value": "−2%",
+          "label": "air volumes, week to 13 Dec, week on week",
+          "asof": "WorldACD",
+          "src": [
+           "acn_peak"
+          ]
+         },
+         {
+          "value": "+70%",
+          "label": "spot rates from the Middle East and South Asia, y/y",
+          "delta": "▲ costs more",
+          "dir": "up",
+          "asof": "WorldACD, week to 6 Dec",
+          "src": [
+           "st_wk49"
+          ]
+         },
+         {
+          "value": "$130.86",
+          "label": "jet fuel per barrel, global average",
+          "delta": "▼ 9.5% w/w",
+          "dir": "down",
+          "asof": "IATA",
+          "src": [
+           "iata_fuel",
+           "acn_fuel"
+          ]
+         },
+         {
+          "value": "+24%",
+          "label": "air cargo rates, full-year 2026 (tonnage +5%)",
+          "asof": "WorldACD",
+          "src": [
+           "acn_peak"
+          ]
+         }
+        ]
+       },
+       {
+        "k": "space",
+        "mm": 3
+       },
+       {
+        "k": "panel",
+        "kicker": "Planning",
+        "title": "Three holidays, one window",
+        "blocks": [
+         {
+          "k": "p",
+          "text": "Lunar New Year (6 February), Ramadan, expected two days later, and Valentine's Day fall together for the first time since the mid-1990s, The Loadstar reports. Importers restocking from Asia and flower exporters will want the same space.",
+          "src": [
+           "ls_triple"
+          ],
+          "cls": ""
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "rule"
+    },
+    {
+     "k": "flow",
+     "n": 2,
+     "blocks": [
+      {
+       "k": "brief",
+       "tag": "US imports",
+       "head": "Brokers go to court over the 5 January rule",
+       "text": [
+        "The US customs brokers' association has asked the trade court to block the rule that foreign importers of record must be CTPAT members or use a validated broker from 5 January; more than 70 trade groups want it delayed to 31 July. More than 500 validation applications are pending. Separately, a trade-court order of 18 December could open more than $30bn of tariff refunds to importers who never sued."
+       ],
+       "src": [
+        "fw_cbp",
+        "fw_ieepa"
+       ],
+       "why": "Do not count on the court: exporters selling to the US on delivered (DDP) terms should confirm a validated broker before 5 January."
+      },
+      {
+       "k": "brief",
+       "tag": "E-commerce",
+       "head": "Europe's parcel freighters keep leaving",
+       "text": [
+        "Brussels Airport's cargo rose 9.3% in November to 75,477 tonnes, with Africa growing on the export side. Europe's e-commerce imports by air were still 39% below June's level in October, Rotate data shows."
+       ],
+       "src": [
+        "acn_bru"
+       ],
+       "why": "Fewer e-commerce freighters leaves more room at the hubs Egyptian exporters use. Use it when negotiating first-quarter rates."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "The logistics business",
+   "title": "The logistics business",
+   "label": "Forto fails · EU–India · Gulf freighters",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "box",
+        "kicker": "Rockit's read",
+        "title": "What changed for forwarders this week",
+        "blocks": [
+         {
+          "k": "p",
+          "text": "Three things matter for our customers. The booking deadline for Lunar New Year is mid-January, and this year it is also the deadline for Ramadan stock. The US importer rule still starts on 5 January unless a court stops it. And a digital forwarder once valued at $2.1bn ran out of money: ask who holds your cargo, and your cash.",
+          "src": null,
+          "cls": ""
+         }
+        ]
+       },
+       {
+        "k": "space",
+        "mm": 3
+       },
+       {
+        "k": "brief",
+        "tag": "Forwarders",
+        "head": "A $2.1bn digital forwarder files for insolvency",
+        "text": [
+         "Berlin's Forto, which raised more than $590m, filed for insolvency on 16 December; operations continue for now. A source told FreightWaves its net revenue was about $10m a year against $60m of operating costs."
+        ],
+        "src": [
+         "fw_forto"
+        ],
+        "why": "A booking platform is not a balance sheet. Check any new provider's payment terms and who issues the bill of lading."
+       },
+       {
+        "k": "brief",
+        "tag": "Trade deals",
+        "head": "India gets duty-free air access to the EU",
+        "text": [
+         "The EU and India signed their free trade agreement on 16 December. Consultancy Aevean calculates that the duty-free share of India's air exports to the EU rises from 29% to 91% when it takes effect, expected in 2027."
+        ],
+        "src": [
+         "acn_euin"
+        ],
+        "why": "Indian apparel, textiles and pharma compete with Egypt's in Europe: the tariff edge narrows from 2027."
+       },
+       {
+        "k": "brief",
+        "tag": "Africa",
+        "head": "A weekly freighter for Kenya's growers",
+        "text": [
+         "DHL Global Forwarding runs a weekly Nairobi–Liège freighter with about 100 tonnes a flight for flowers and produce."
+        ],
+        "src": [
+         "acn_nbo"
+        ],
+        "why": "Kenyan produce now lands at the same Belgian gateway as Cairo's new freighter, before Valentine's Day."
+       }
+      ],
+      [
+       {
+        "k": "table",
+        "caption": "Deals and moves · 14–21 Dec",
+        "head": [
+         "Company",
+         "What happened"
+        ],
+        "rows": [
+         {
+          "cells": [
+           "Kuehne+Nagel",
+           "Buys Danish road group Freja: 1,200 staff, $820.5m sales"
+          ],
+          "src": [
+           "fw_freja"
+          ]
+         },
+         {
+          "cells": [
+           "UPS",
+           "Orders eight 777Fs and twelve 777-8Fs, from 2028"
+          ],
+          "src": [
+           "acn_ups"
+          ]
+         },
+         {
+          "cells": [
+           "DSV",
+           "Long-term charter of an Air Atlanta 747-400 freighter"
+          ],
+          "src": [
+           "acn_dsv"
+          ]
+         },
+         {
+          "cells": [
+           "ANA Cargo",
+           "Suspected cyber attack halts domestic cargo acceptance"
+          ],
+          "src": [
+           "acn_ana"
+          ]
+         },
+         {
+          "cells": [
+           "DHL (EAT Leipzig)",
+           "Pilots hold a 12-hour warning strike, 17–18 Dec"
+          ],
+          "src": [
+           "acn_eat"
+          ]
+         }
+        ]
+       },
+       {
+        "k": "brief",
+        "tag": "Gulf hubs",
+        "head": "Emirates adds freighters while Dubai's cargo shrinks",
+        "text": [
+         "Emirates SkyCargo's freighter network grew from just over 40 destinations in March to 68, with 21 freighters, including a new Dubai–Casablanca–Paris rotation. Dubai International's cargo fell nearly a quarter in January–September, EnterpriseAM reports, and analysts cite UAE import yields 60–80% higher since the war began."
+        ],
+        "src": [
+         "acn_ek",
+         "eam_uae"
+        ],
+        "why": "Gulf carriers will be hunting transit cargo in 2027, including Asia–North Africa. Ask for quotes via Dubai as well as direct."
+       },
+       {
+        "k": "brief",
+        "tag": "2027 outlook",
+        "head": "More air capacity than demand",
+        "text": [
+         "On a Flexport webinar, Xeneta forecast air capacity growing 3–5% in 2027 against demand of 2–4%, and consultancy Aevean 5–7% against 3–5%. Aevean said capacity grew just under 2.5% this year because the Gulf conflict cut flying hours. Data-centre cargo rose from about 4% of air tonnage in 2025 to nearly 7% in 2026."
+        ],
+        "src": [
+         "st_cap27"
+        ],
+        "why": "Tender air freight in the first quarter with index-linked clauses, not fixed twelve-month rates."
+       }
+      ]
+     ]
+    },
+    {
+     "k": "space",
+     "mm": 2
+    },
+    {
+     "k": "kicker",
+     "text": "Air and logistics in four numbers"
+    },
+    {
+     "k": "tiles",
+     "cols": 4,
+     "items": [
+      {
+       "value": "$2.1bn",
+       "label": "Forto's last valuation, before insolvency on 16 Dec",
+       "asof": "FreightWaves",
+       "src": [
+        "fw_forto"
+       ]
+      },
+      {
+       "value": "91%",
+       "label": "of India → EU air trade duty-free under the new deal (29% now)",
+       "asof": "Aevean via Air Cargo News",
+       "src": [
+        "acn_euin"
+       ]
+      },
+      {
+       "value": "68",
+       "label": "Emirates SkyCargo freighter destinations (just over 40 in March)",
+       "asof": "Emirates, 17 Dec",
+       "src": [
+        "acn_ek"
+       ]
+      },
+      {
+       "value": ">$30bn",
+       "label": "US tariff refunds a court order could open to non-litigants",
+       "asof": "FreightWaves, 21 Dec",
+       "src": [
+        "fw_ieepa"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Geopolitics & trade policy",
+   "title": "Geopolitics & trade policy",
+   "label": "No deal in the Gulf · January's rules",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1.15fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "lead",
+        "kicker": "Washington, Tehran and Doha",
+        "head": "Talks without negotiations, and a blockade that both sides are tightening",
+        "deck": "Qatar is mediating, Iran denies “serious negotiations”, and Tehran says it has ordered strikes on US ships that come too close. Iran's rule on ships that call at Israel still starts on 1 January.",
+        "text": [
+         "US Central Command said on 20 December that its forces have turned back 174 commercial ships and disabled seven trying to break the blockade of Iran, and let 122 through on humanitarian grounds, Marine Insight reports. Secretary of State Marco Rubio said energy shipments through Hormuz are about 80% restored. Iran's security council secretary Mohsen Rezaei told state television on 14 December that Tehran had issued its first orders to strike US ships that come within an unspecified distance, Reuters reported via EnterpriseAM.",
+         "Qatar's prime minister said on 17 December that Doha is still mediating towards a “comprehensive deal”. Iran's foreign minister said messages have been exchanged but there are no “serious negotiations”. We found no new statement on Iran's rule that ships calling at Israeli ports lose Hormuz access for 24 months from 1 January: it stands as announced. President Sisi held his first call with Israel's new prime minister, Gadi Eisenkot, and Gaza's new police recruits will train in Egypt."
+        ],
+        "src": [
+         "mi_blockade",
+         "eam_mp16",
+         "eam_mp18",
+         "mi_pgsa",
+         "eam_22"
+        ],
+        "why": "Plan the first quarter on no ceasefire. Ask carriers now whether the ships on your Egypt–Gulf services call Israel, because the 1 January rule has not been withdrawn. Gaza stabilisation is being organised from Egypt: aid and reconstruction cargo, when it comes, will move through Sinai, El Arish and Port Said."
+       }
+      ],
+      [
+       {
+        "k": "table",
+        "caption": "Policy tracker · as of 22 December",
+        "head": [
+         "Issue",
+         "Status",
+         "Next date"
+        ],
+        "rows": [
+         {
+          "cells": [
+           "Iran: Hormuz ban on ships calling at Israel",
+           "Announced; no update found",
+           "1 Jan 2027"
+          ],
+          "src": [
+           "mi_pgsa"
+          ]
+         },
+         {
+          "cells": [
+           "EU ban on all Russian LNG",
+           "Takes effect",
+           "1 Jan 2027"
+          ],
+          "src": [
+           "gc_lngban"
+          ]
+         },
+         {
+          "cells": [
+           "EU CBAM: Egyptian iron and steel defaults",
+           "Revised; mark-up doubles to 20%",
+           "1 Jan / 1 Feb"
+          ],
+          "src": [
+           "eam_22"
+          ]
+         },
+         {
+          "cells": [
+           "US “overcapacity” tariffs (14 + Mexico)",
+           "Mexico finding published 16 Dec",
+           "5 Jan / 25 Jan"
+          ],
+          "src": [
+           "fr_301_cn",
+           "fr_mex"
+          ]
+         },
+         {
+          "cells": [
+           "US Section 232 probe: batteries",
+           "Comments open",
+           "6 Jan 2027"
+          ],
+          "src": [
+           "fr_batt"
+          ]
+         },
+         {
+          "cells": [
+           "US port fees on Chinese ships",
+           "Suspended; no extension found",
+           "9 Jan 2027"
+          ],
+          "src": [
+           "fr_portfee",
+           "fr_list"
+          ]
+         },
+         {
+          "cells": [
+           "China's countermeasures on US goods",
+           "Suspended; no change verified",
+           "10 Jan 2027"
+          ],
+          "src": [
+           "gc_truce"
+          ]
+         },
+         {
+          "cells": [
+           "EU waste-export ban",
+           "Egypt cleared for ferrous scrap only",
+           "21 May 2027"
+          ],
+          "src": [
+           "eam_scrap"
+          ]
+         }
+        ]
+       },
+       {
+        "k": "panel",
+        "kicker": "Washington",
+        "title": "Deals for India and Vietnam; no paper yet for ships",
+        "blocks": [
+         {
+          "k": "p",
+          "text": "At the G20 summit on 14–15 December, USTR says the US concluded trade deals with India, which committed to buy $500bn of US goods over five years, and with Vietnam. Presidents Trump and Xi met for the fourth time this year. But a Federal Register search to 22 December found no extension of the pause on US port fees for Chinese ships, which ends on 9 January, and no notice naming Egypt.",
+          "src": [
+           "ustr_india",
+           "ustr_g20",
+           "fr_list"
+          ],
+          "cls": ""
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "rule"
+    },
+    {
+     "k": "kicker",
+     "text": "Eight weeks of deadlines · key dates from this issue"
+    },
+    {
+     "k": "html",
+     "html": "<svg width=\"680\" height=\"150\" viewBox=\"0 0 680 150\" xmlns=\"http://www.w3.org/2000/svg\" style=\"display:block;overflow:visible\"><defs><linearGradient id=\"tlg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#A88329\"/><stop offset=\"17%\" stop-color=\"#C09934\"/><stop offset=\"33%\" stop-color=\"#DEC163\"/><stop offset=\"50%\" stop-color=\"#F7E590\"/><stop offset=\"67%\" stop-color=\"#DEC161\"/><stop offset=\"83%\" stop-color=\"#C29B36\"/><stop offset=\"100%\" stop-color=\"#A88228\"/></linearGradient></defs><line x1=\"20\" y1=\"76\" x2=\"655\" y2=\"76\" stroke=\"#1b2333\" stroke-width=\"1.4\"/><text x=\"136.73214285714286\" y=\"90\" font-family=\"IBM Plex Mono\" font-size=\"7.5\" fill=\"#5d6577\" letter-spacing=\"1.5\" text-anchor=\"end\">JAN</text><text x=\"488.25\" y=\"90\" font-family=\"IBM Plex Mono\" font-size=\"7.5\" fill=\"#5d6577\" letter-spacing=\"1.5\" text-anchor=\"end\">FEB</text><line x1=\"54.0\" y1=\"76\" x2=\"54.0\" y2=\"28\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"54.0\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"58.0\" y=\"14\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">24 Dec</text><text x=\"58.0\" y=\"25\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">Post-IMF economic plan</text><line x1=\"144.7\" y1=\"76\" x2=\"144.7\" y2=\"119\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"144.7\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"148.7\" y=\"130\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">1 Jan</text><text x=\"148.7\" y=\"141\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">January tariffs · Iran's Israel-call rule · CBAM steel values</text><line x1=\"190.1\" y1=\"76\" x2=\"190.1\" y2=\"58\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"190.1\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"194.1\" y=\"44\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">5 Jan</text><text x=\"194.1\" y=\"55\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">US importer rule</text><line x1=\"241.1\" y1=\"76\" x2=\"241.1\" y2=\"91\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"241.1\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"245.1\" y=\"102\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">9–10 Jan</text><text x=\"245.1\" y=\"113\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">US port-fee pause & China truce end</text><line x1=\"292.1\" y1=\"76\" x2=\"292.1\" y2=\"28\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"292.1\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"296.1\" y=\"14\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">14 Jan</text><text x=\"296.1\" y=\"25\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">January Med tariffs expire</text><line x1=\"416.9\" y1=\"76\" x2=\"416.9\" y2=\"119\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"416.9\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"420.9\" y=\"130\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">25 Jan</text><text x=\"420.9\" y=\"141\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">USTR tariff hearings</text><line x1=\"450.9\" y1=\"76\" x2=\"450.9\" y2=\"58\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"450.9\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"454.9\" y=\"44\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">28 Jan</text><text x=\"454.9\" y=\"55\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">CBE rate decision</text><line x1=\"496.2\" y1=\"76\" x2=\"496.2\" y2=\"91\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"496.2\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"500.2\" y=\"102\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">1 Feb</text><text x=\"500.2\" y=\"113\" text-anchor=\"start\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">CBAM certificate sales</text><line x1=\"564.3\" y1=\"76\" x2=\"564.3\" y2=\"28\" stroke=\"#c9b98f\" stroke-width=\".8\"/><circle cx=\"564.3\" cy=\"76\" r=\"5\" fill=\"url(#tlg)\" stroke=\"#1b2333\" stroke-width=\".8\"/><text x=\"560.3\" y=\"14\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-weight=\"600\" font-size=\"8.4\" fill=\"#8a6514\">6–8 Feb</text><text x=\"560.3\" y=\"25\" text-anchor=\"end\" font-family=\"Inter\" font-size=\"8.6\" fill=\"#1b2333\">Lunar New Year · Ramadan (exp.)</text></svg>"
+    },
+    {
+     "k": "p",
+     "text": "Sources: EnterpriseAM, Marine Insight, gCaptain, Federal Register, The Loadstar, Air Cargo News and others (pp. 14–15).",
+     "src": [
+      "eam_0222",
+      "cn_msc_jan",
+      "cn_cma_jan",
+      "mi_pgsa",
+      "eam_22",
+      "fw_cbp",
+      "fr_portfee",
+      "gc_truce",
+      "fr_301_cn",
+      "eam_mpc",
+      "ls_triple"
+     ],
+     "cls": "srcline"
+    }
+   ]
+  },
+  {
+   "section": "Geopolitics & trade policy",
+   "title": "War, sanctions & trade rules",
+   "label": "Geopolitics · continued",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1fr 1.15fr",
+     "gap": "9mm",
+     "style": "margin-bottom:3mm",
+     "columns": [
+      [
+       {
+        "k": "chart",
+        "type": "hbar",
+        "width_mm": 72,
+        "max": 18,
+        "dp": 0,
+        "sub": "Orbital Risk Intelligence · ships struck in four days",
+        "title": "The Gulf's worst four days",
+        "rows": [
+         [
+          "1–4 March",
+          12,
+          "spot"
+         ],
+         [
+          "10–13 October",
+          11,
+          "spot"
+         ],
+         [
+          "13–16 December",
+          14,
+          "gold"
+         ]
+        ],
+        "note": "Orbital's counts, via gCaptain. Seven ships were struck on 16 December alone, the most in one day this year. Orbital attributes the attacks to Iran; UKMTO names no attacker.",
+        "src": [
+         "gc_high"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "kicker",
+        "text": "The week in six numbers"
+       },
+       {
+        "k": "tiles",
+        "cols": 2,
+        "items": [
+         {
+          "value": "~7%",
+          "label": "of hull value: Hormuz war-risk premium, from about 5%",
+          "dir": "up",
+          "asof": "McGill via Bloomberg, 18 Dec",
+          "src": [
+           "gc_insure"
+          ]
+         },
+         {
+          "value": "174",
+          "label": "ships turned back by the US blockade; 7 disabled",
+          "asof": "CENTCOM, 20 Dec",
+          "src": [
+           "mi_blockade"
+          ]
+         },
+         {
+          "value": "~23m b/d",
+          "label": "Middle East oil shipments, early December, near pre-war",
+          "asof": "Kpler via Bloomberg",
+          "src": [
+           "gc_insure"
+          ]
+         },
+         {
+          "value": "11 of 12",
+          "label": "operable Qatari LNG trains active on 14 December",
+          "asof": "Bloomberg satellite analysis",
+          "src": [
+           "gc_qatar"
+          ]
+         },
+         {
+          "value": "245",
+          "label": "tankers found broadcasting false positions, Jan 2025–Mar 2026",
+          "asof": "SkyTruth via gCaptain",
+          "src": [
+           "gc_skytruth"
+          ]
+         },
+         {
+          "value": "8.48m b/d",
+          "label": "Russian crude output in November, lowest since 2003",
+          "asof": "Bloomberg, 21 Dec",
+          "src": [
+           "gc_rusoil"
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "flow",
+     "n": 2,
+     "blocks": [
+      {
+       "k": "brief",
+       "tag": "Insurance",
+       "head": "War-risk cover costs more, and Basra joins the list",
+       "text": [
+        "War-risk premiums for a Hormuz transit have risen to about 7% of a ship's value from about 5%, broker McGill and Partners told Bloomberg; the wartime peak was 10%. Drones hit tankers loading near Basra on 15, 16 and 20 December, Iraqi officials told Reuters; Iraq did not name an attacker."
+       ],
+       "src": [
+        "gc_insure",
+        "gc_basra",
+        "eam_mp18"
+       ],
+       "why": "Charterers pass premiums on. Expect dearer delivered Gulf and Iraqi crude, products and LNG in January."
+      },
+      {
+       "k": "brief",
+       "tag": "Sanctions",
+       "head": "Lists move both ways, and reach Egyptian banks",
+       "text": [
+        "The US lifted sanctions on nine tankers and six companies on 18 December, after eight tankers a week earlier, and is studying how sanctioned tankers could be sold back into legitimate trade, Bloomberg reports. The National Bank of Egypt has taken over Banque Misr's five UAE branches, which the US Treasury had proposed cutting off from dollar clearing over alleged Iran links."
+       ],
+       "src": [
+        "gc_babylon",
+        "gc_unlock",
+        "eam_nbe"
+       ],
+       "why": "Screen ships per fixture, not per quarter. If you pay through Gulf branches, check the correspondent route."
+      },
+      {
+       "k": "brief",
+       "tag": "Black Sea",
+       "head": "Drones hit three ships at the Danube mouth",
+       "text": [
+        "Drones struck a tanker, a cargo ship and a container ship near Romania's Sulina channel on 18 December; the tanker's Turkish master was killed. Romania's president blamed Russia, which denies targeting NATO countries. About 18 ships have been struck off Romania and Bulgaria since October."
+       ],
+       "src": [
+        "mi_sulina",
+        "gc_sulina"
+       ],
+       "why": "This is the shuttle route behind Egypt's wheat imports. Black Sea war-risk cover and grain freight stay elevated."
+      },
+      {
+       "k": "brief",
+       "tag": "Energy",
+       "head": "The EU's Russian LNG ban starts on 1 January",
+       "text": [
+        "Russian LNG still meets about 7% of EU gas needs, Bloomberg reports, and the ban now covers long-term contracts too. The EU has re-listed three LNG carriers, barred from its ports since 18 December."
+       ],
+       "src": [
+        "gc_lngban",
+        "gc_relist"
+       ],
+       "why": "Russian LNG rerouted to Asia may transit Suez: agents and bunker suppliers should screen every call."
+      },
+      {
+       "k": "brief",
+       "tag": "EU rules",
+       "head": "New carbon values for Egyptian steel",
+       "text": [
+        "The Commission has revised its CBAM default values for iron and steel from Egypt, applying from 1 January, EnterpriseAM reports; the mark-up on defaults doubles to 20% in 2027. The template for producers to report actual emissions was published on 18 December. Egypt may keep importing EU ferrous scrap after May 2027, but not copper or aluminium scrap."
+       ],
+       "src": [
+        "eam_22",
+        "taxud_tpl",
+        "eam_scrap"
+       ],
+       "why": "Steel exporters: agree with EU buyers now who files actual emissions data, or pay on defaults."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Egypt desk",
+   "title": "Egypt desk",
+   "label": "Rates held at 20% · importer register · truck loads",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1.15fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "lead",
+        "kicker": "Money at home",
+        "head": "The Central Bank holds at 20%",
+        "deck": "Most local analysts expected another rise after November's inflation and the fuel increase. The pound is steadier than in October, and the next decision is on 28 January.",
+        "text": [
+         "The Central Bank's Monetary Policy Committee left its overnight deposit rate at 20% and its lending rate at 21% on 17 December. Four of the six local analysts polled by EnterpriseAM had expected a one-point rise. The bank said October's rise keeps policy tight enough while the fuel increase feeds through. It expects December inflation to rise and to start falling in the first quarter of 2027.",
+         "The Central Bank's average market rate was EGP 54.20 per dollar on 17 December, against 56.09 on 29 October, EnterpriseAM reports from the bank's data. The IMF programme expired on 15 December. The African Development Bank approved a $500m concessional loan, and the government's 2027–2030 economic programme is due on 24 December."
+        ],
+        "src": [
+         "eam_mpc",
+         "eam_afdb",
+         "eam_0222"
+        ],
+        "why": "Pound financing costs stay where they are until at least 28 January. December's inflation figure, the first to include the fuel rise, comes out in January: keep pound quotes short until then."
+       }
+      ],
+      [
+       {
+        "k": "chart",
+        "type": "hbar",
+        "width_mm": 68,
+        "max": 24,
+        "prefix": "$",
+        "suffix": "bn",
+        "dp": 1,
+        "sub": "CAPMAS · imports from G20 countries, Jan–Oct 2026",
+        "title": "Where Egypt's imports come from",
+        "rows": [
+         [
+          "China",
+          19.1,
+          "gold"
+         ],
+         [
+          "United States",
+          15.4,
+          "spot"
+         ],
+         [
+          "Saudi Arabia",
+          9.6,
+          "spot"
+         ],
+         [
+          "Russia",
+          6.7,
+          "spot"
+         ],
+         [
+          "Germany",
+          4.4,
+          "spot"
+         ]
+        ],
+        "note": "Imports from the G20 rose 26.1% to $78.3bn; exports to it rose 17.7% to $20.6bn.",
+        "src": [
+         "zw_g20"
+        ]
+       },
+       {
+        "k": "kicker",
+        "text": "Money & policy"
+       },
+       {
+        "k": "tiles",
+        "cols": 2,
+        "items": [
+         {
+          "value": "20%",
+          "label": "overnight deposit rate; lending rate 21%",
+          "asof": "CBE, 17 Dec",
+          "src": [
+           "eam_mpc"
+          ]
+         },
+         {
+          "value": "28 Jan",
+          "label": "next rate meeting (27 Jan if the 28th is a holiday)",
+          "asof": "CBE schedule",
+          "src": [
+           "eam_mpc"
+          ]
+         },
+         {
+          "value": "54.20",
+          "label": "EGP per USD, CBE average market rate (sell)",
+          "asof": "17 Dec, via EnterpriseAM",
+          "src": [
+           "eam_mpc"
+          ]
+         },
+         {
+          "value": "$500m",
+          "label": "African Development Bank budget-support loan",
+          "asof": "EnterpriseAM, 20 Dec",
+          "src": [
+           "eam_afdb"
+          ]
+         }
+        ]
+       },
+       {
+        "k": "kicker",
+        "text": "Dates at home"
+       },
+       {
+        "k": "ticks",
+        "items": [
+         "**24 Dec:** the 2027–2030 economic programme is unveiled.",
+         "**31 Dec:** last day to apply to settle a pending tax dispute.",
+         "**1 Jan:** private-sector minimum wage rises to EGP 8,500.",
+         "**7 Jan:** Coptic Christmas, a Thursday."
+        ],
+        "srcs": [
+         [
+          "eam_0222"
+         ],
+         [
+          "zw_eta"
+         ],
+         [
+          "eam_0222"
+         ],
+         [
+          "eam_0222"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "rule"
+    },
+    {
+     "k": "grid",
+     "cols": "1.1fr 1fr",
+     "gap": "9mm",
+     "columns": [
+      [
+       {
+        "k": "box",
+        "kicker": "Imports",
+        "title": "Licensed brands can join the importer register",
+        "blocks": [
+         {
+          "k": "p",
+          "text": "Ministerial Decree 559 of 2026 opens GOEIC's register of foreign suppliers to companies licensed to use someone else's trademark, alongside factories and brand owners. Goods for trade are released only if they come from a registered source. Registration now takes effect on filing unless GOEIC issues a reasoned rejection within five business days, and suppliers can file through Egyptian embassies and consulates.",
+          "src": [
+           "zw_goeic",
+           "eam_0222"
+          ],
+          "cls": ""
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "kicker",
+        "text": "Customs & trade rules watch"
+       },
+       {
+        "k": "ticks",
+        "items": [
+         "**Truck loads (draft):** 13.5 tonnes an axle, 5% over free, then EGP 35 per extra tonne up to 30% over, and fines beyond. Officials say the draft is not final; no start date.",
+         "**EU scrap:** Egypt may keep importing EU iron and steel scrap after the EU's waste-export ban of 21 May 2027, but not copper or aluminium scrap.",
+         "**Bulk cargo:** revised IMSBC Code schedules become mandatory on 1 January; check moisture certificates for mineral cargoes.",
+         "**Forwarding deal:** MSC's logistics arm AGL filed its offer for Egytrans Nosco at EGP 12.25 a share, with a 75% minimum; the board will call a delisting vote."
+        ],
+        "srcs": [
+         [
+          "eam_axle"
+         ],
+         [
+          "eam_scrap"
+         ],
+         [
+          "zw_imsbc"
+         ],
+         [
+          "eam_agl",
+          "eam_0222"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Egypt desk",
+   "title": "Egypt & the region",
+   "label": "Sokhna · inland rates · Safaga · Libya",
+   "blocks": [
+    {
+     "k": "flow",
+     "n": 2,
+     "blocks": [
+      {
+       "k": "brief",
+       "tag": "Inland",
+       "head": "Maersk raises Egyptian inland rates, backdated",
+       "text": [
+        "After the fuel price rise, Maersk will revise its inland transport rates in Egypt, Container News reports. Spot shipments moved since 9 December will be charged retroactively through a surcharge, and contract rates adjusted from the same date. No percentage has been given."
+       ],
+       "src": [
+        "cn_inland"
+       ],
+       "why": "Invoices for moves already made will be revised upward. Hold accruals open and ask for the new rate card in writing."
+      },
+      {
+       "k": "brief",
+       "tag": "Sokhna",
+       "head": "A terminal with 1.7m TEU, and more factories",
+       "text": [
+        "Sokhna's Red Sea Container Terminal has first-phase capacity of 1.7m TEU a year, Euronews reports, and Egyptian ports handled 11.1m TEU in 2025 (+24.3%), 6.7m of it transit. The Suez Canal zone says it has contracted $18.43bn of projects since July 2022. India's CLN Energy will start a $50m battery plant at Sokhna in March."
+       ],
+       "src": [
+        "en_ports",
+        "zw_scz",
+        "eam_cln"
+       ],
+       "why": "New plants mean machinery imports first. Transit is about 60% of Egypt's boxes (our arithmetic), so volumes follow the Suez recovery."
+      },
+      {
+       "k": "brief",
+       "tag": "Red Sea",
+       "head": "Seven sellers, one ship",
+       "text": [
+        "KMTC is taking slots on the weekly Shanghai–Ningbo–Nansha–Jeddah–Sokhna loop of eight ships of about 7,000 TEU, which seven companies now sell (our count). Yang Ming joins a second China–Jeddah–Aqaba–Sokhna loop in January. CU Lines starts a Sokhna–Alexandria–Turkey feeder."
+       ],
+       "src": [
+        "cn_kmtc",
+        "cn_ym",
+        "cn_cul"
+       ],
+       "why": "Splitting Asia–Sokhna bookings across carriers is not a backup if both are on the same ship. Ask for the vessel name."
+      },
+      {
+       "k": "brief",
+       "tag": "Med ports",
+       "head": "Port Said gains a call, Damietta loses one",
+       "text": [
+        "CMA CGM's Europe–India EPIC service adds a westbound call at Port Said. From late December MSC's Med–US East Coast loop no longer calls Damietta. Premier's 2027 network would bring Damietta five mainline calls from April–May (page 4)."
+       ],
+       "src": [
+        "cn_epic",
+        "cn_emusa",
+        "cn_premier"
+       ],
+       "why": "Exporters to the US east coast via Damietta should check their January routing with MSC now."
+      },
+      {
+       "k": "brief",
+       "tag": "Saudi ports",
+       "head": "Jazan is hit; Jeddah gets a new China–Egypt loop",
+       "text": [
+        "A projectile hit a pier at Jazan port on 20 December, killing one worker; Saudi officials said operations were not affected, Reuters reports. Saudi ports announced a Red Sea Express service of 7,000 TEU linking Jeddah with China and Egypt; the Egyptian port is not named."
+       ],
+       "src": [
+        "zw_jazan",
+        "zw_rsx"
+       ],
+       "why": "Jeddah is Sokhna's main relay partner. Keep war-risk clauses, and a Port Said alternative."
+      },
+      {
+       "k": "brief",
+       "tag": "Safaga",
+       "head": "A container terminal for Upper Egypt",
+       "text": [
+        "Safaga 2, run by AD Ports' Noatum under a 30-year concession, is designed for up to 450,000 TEU and 5m tonnes of dry bulk a year, EnterpriseAM reports; the Transport Ministry has set aside EGP 2.5bn for Red Sea port upgrades. No opening date was given."
+       ],
+       "src": [
+        "eam_saf"
+       ],
+       "why": "A shorter route to the Gulf for Upper Egypt's exporters than trucking to Sokhna, once it opens."
+      },
+      {
+       "k": "brief",
+       "tag": "Trade",
+       "head": "Imports cost 20 times exports, by the box",
+       "text": [
+        "Egypt's trade with G20 countries rose 24.2% to $98.9bn in January–October, CAPMAS says; farm exports reached about $11.5bn in 2026. Booking platform Ocean-Rate found a 40ft offered at $9,178 from Ningbo to Damietta and $465 from Alexandria to Rotterdam on 12–13 December; these are its own online searches, not an index."
+       ],
+       "src": [
+        "zw_g20",
+        "zw_agri",
+        "or_egypt"
+       ],
+       "why": "Cheap backhaul space is an opening for exporters to Europe while the imbalance lasts."
+      },
+      {
+       "k": "brief",
+       "tag": "Libya",
+       "head": "Letters of credit under strain",
+       "text": [
+        "The US Federal Reserve has suspended dollar transfers with Libya's central bank, Reuters reports; a Libyan official said the bank “will be unable to cover” letters of credit. The dinar fell to almost 12 per dollar on the unofficial market, from 9 in October."
+       ],
+       "src": [
+        "zw_libya"
+       ],
+       "why": "Exporters by road through Salloum or by sea to Benghazi and Misrata: ask for cash in advance or a letter of credit confirmed outside Libya."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "The toolkit",
+   "title": "The toolkit",
+   "label": "Practical · your landed cost, line by line",
+   "blocks": [
+    {
+     "k": "box",
+     "kicker": "Rockit explains",
+     "title": "Four weeks of cost changes, and what to ask about each",
+     "style": "margin-bottom:4mm",
+     "blocks": [
+      {
+       "k": "p",
+       "text": "Between now and the middle of January, several lines on a typical import or export bill change: ocean tariffs, inland haulage, carbon paperwork for the EU, and rules at Hormuz and in the US. These are the dates in this issue that change what you pay. Each carrier's or authority's own notice is what counts.",
+       "src": null,
+       "cls": ""
+      },
+      {
+       "k": "html",
+       "html": "<table class=\"t\" style=\"color:#e7e3d3;margin-top:1mm\"><tr><th style=\"color:#a9b1c2;border-color:#d6d2c2\">Date</th><th style=\"color:#a9b1c2;border-color:#d6d2c2\">What changes</th><th style=\"color:#a9b1c2;border-color:#d6d2c2\">What to ask</th></tr>\n<tr><td style=\"border-color:#2c3b5c;white-space:nowrap\"><b>From 9 Dec</b></td><td style=\"border-color:#2c3b5c\">Maersk's Egyptian inland rates, revised retroactively</td><td style=\"border-color:#2c3b5c\">The new inland rate card, and which moves are re-invoiced</td></tr>\n<tr><td style=\"border-color:#2c3b5c;white-space:nowrap\"><b>1 Jan</b></td><td style=\"border-color:#2c3b5c\">East Med tariffs: MSC $8,100, CMA CGM $8,700 per 40ft</td><td style=\"border-color:#2c3b5c\">Validity dates in writing, and the surcharges on top</td></tr>\n<tr><td style=\"border-color:#2c3b5c;white-space:nowrap\"><b>1 Jan</b></td><td style=\"border-color:#2c3b5c\">New EU carbon (CBAM) default values for Egyptian steel</td><td style=\"border-color:#2c3b5c\">Who files the mill's actual emissions, and by when</td></tr>\n<tr><td style=\"border-color:#2c3b5c;white-space:nowrap\"><b>1 Jan</b></td><td style=\"border-color:#2c3b5c\">Iran's Hormuz ban on ships that call at Israel (announced)</td><td style=\"border-color:#2c3b5c\">Whether the ship on your Gulf service calls Israel</td></tr>\n<tr><td style=\"border-color:#2c3b5c;white-space:nowrap\"><b>5 Jan</b></td><td style=\"border-color:#2c3b5c\">US rule on foreign importers of record (court challenge pending)</td><td style=\"border-color:#2c3b5c\">Your US broker's CTPAT status, before you ship DDP</td></tr>\n<tr><td style=\"border-color:#2c3b5c;white-space:nowrap\"><b>14–15 Jan</b></td><td style=\"border-color:#2c3b5c\">January tariffs expire; Hapag-Lloyd India +$1,000; ONE fuel surcharge</td><td style=\"border-color:#2c3b5c\">The mid-January rate, before you book Lunar New Year cargo</td></tr></table>"
+      },
+      {
+       "k": "p",
+       "text": "Sources: Container News (Maersk, MSC, CMA CGM, Hapag-Lloyd, ONE), EnterpriseAM (CBAM), Marine Insight (Iran), FreightWaves (US rule).",
+       "src": [
+        "cn_inland",
+        "cn_msc_jan",
+        "cn_cma_jan",
+        "eam_22",
+        "mi_pgsa",
+        "fw_cbp",
+        "cn_hl_isc",
+        "cn_one_efs"
+       ],
+       "cls": "small"
+      }
+     ]
+    },
+    {
+     "k": "grid",
+     "cols": "1fr 1fr 1fr",
+     "gap": "6mm",
+     "columns": [
+      [
+       {
+        "k": "kicker",
+        "text": "If you import"
+       },
+       {
+        "k": "ticks",
+        "items": [
+         "Benchmark Asia–Egypt quotes against $6,700–7,400 per 40ft spot (Drewry, Freightos), dated 17–18 December, and $8,100–8,700 tariffs from 1 January.",
+         "Book Ramadan stock from Asia by mid-January.",
+         "Ask whether each booking sails via Suez or the Cape, and for the vessel name.",
+         "Licensed-brand importers: check the new GOEIC register route for held shipments."
+        ]
+       }
+      ],
+      [
+       {
+        "k": "kicker",
+        "text": "If you export"
+       },
+       {
+        "k": "ticks",
+        "items": [
+         "Steel to the EU: agree the emissions data route before 1 January.",
+         "To Libya: cash in advance, or a letter of credit confirmed outside Libya.",
+         "To the US on DDP terms: confirm a CTPAT-validated broker before 5 January.",
+         "Produce by air: ask about Cairo–Liège and Cairo–Cardiff freighters before Valentine's week."
+        ]
+       }
+      ],
+      [
+       {
+        "k": "kicker",
+        "text": "If you forward"
+       },
+       {
+        "k": "ticks",
+        "items": [
+         "Re-quote inland legs; state the fuel basis and who pays any overload fee.",
+         "Check whether Gulf-service ships call Israel before 1 January.",
+         "Re-screen tankers and counterparties per fixture: sanctions lists moved both ways this week.",
+         "Ask airlines for fuel-surcharge cuts: jet fuel is 18.5% below a month ago."
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "k": "rule"
+    },
+    {
+     "k": "panel",
+     "kicker": "Ask the desk",
+     "title": "Send us a lane",
+     "blocks": [
+      {
+       "k": "p",
+       "text": "Tell us origin, destination, commodity, volume and timing, and we will come back with an all-in quote that names every line above, with its routing, validity and the date each charge applies.",
+       "src": null,
+       "cls": ""
+      },
+      {
+       "k": "p",
+       "text": "**inquiry@rockit.com.eg** · +20 2 2690 7601 · rockit-transport.com",
+       "src": null,
+       "cls": ""
+      },
+      {
+       "k": "p",
+       "text": "Offices in Cairo, Alexandria, Ain Sokhna, Port Said and Damietta.",
+       "src": null,
+       "cls": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Calendar & glossary",
+   "title": "Calendar & glossary",
+   "label": "Dates to diarise · words we use",
+   "blocks": [
+    {
+     "k": "grid",
+     "cols": "1.25fr 1fr",
+     "gap": "8mm",
+     "columns": [
+      [
+       {
+        "k": "table",
+        "caption": "The next eight weeks",
+        "head": [
+         "Date",
+         "Event",
+         "Why it matters"
+        ],
+        "num_cols": [
+         0
+        ],
+        "rows": [
+         {
+          "cells": [
+           "24 Dec",
+           "2027–2030 economic programme unveiled",
+           "Policy after the IMF"
+          ],
+          "src": [
+           "eam_0222"
+          ]
+         },
+         {
+          "cells": [
+           "31 Dec",
+           "Tax-dispute settlement deadline; last Russian LNG to the EU",
+           "Tax; gas prices"
+          ],
+          "src": [
+           "zw_eta",
+           "gc_lngban"
+          ]
+         },
+         {
+          "cells": [
+           "1 Jan 2027",
+           "MSC and CMA CGM Med tariffs; Maersk N. Europe PSS",
+           "Asia–Egypt cost"
+          ],
+          "src": [
+           "cn_msc_jan",
+           "cn_cma_jan",
+           "cn_maersk_ne"
+          ]
+         },
+         {
+          "cells": [
+           "1 Jan 2027",
+           "Iran's Israel-call ban; EU Russian LNG ban; CBAM steel values",
+           "Gulf services; EU steel"
+          ],
+          "src": [
+           "mi_pgsa",
+           "gc_lngban",
+           "eam_22"
+          ]
+         },
+         {
+          "cells": [
+           "1 Jan 2027",
+           "IMSBC bulk-cargo rules; minimum wage EGP 8,500",
+           "Bulk exports; local costs"
+          ],
+          "src": [
+           "zw_imsbc",
+           "eam_0222"
+          ]
+         },
+         {
+          "cells": [
+           "5 Jan 2027",
+           "US importer rule; tariff hearing requests due",
+           "US trade"
+          ],
+          "src": [
+           "fw_cbp",
+           "fr_301_cn"
+          ]
+         },
+         {
+          "cells": [
+           "7 Jan 2027",
+           "Coptic Christmas; CMA CGM India–Med +$500",
+           "Working days; India cargo"
+          ],
+          "src": [
+           "eam_0222",
+           "cn_cma_isc"
+          ]
+         },
+         {
+          "cells": [
+           "9–10 Jan 2027",
+           "US port-fee pause and China's truce end",
+           "Transpacific surcharge risk"
+          ],
+          "src": [
+           "fr_portfee",
+           "gc_truce"
+          ]
+         },
+         {
+          "cells": [
+           "14 Jan 2027",
+           "January Med tariffs expire at the latest",
+           "Next Asia–Med rate due"
+          ],
+          "src": [
+           "cn_msc_jan",
+           "cn_cma_jan"
+          ]
+         },
+         {
+          "cells": [
+           "15 Jan 2027",
+           "Hapag-Lloyd India +$1,000; ONE fuel surcharge",
+           "India and Asia cargo"
+          ],
+          "src": [
+           "cn_hl_isc",
+           "cn_one_efs"
+          ]
+         },
+         {
+          "cells": [
+           "Mid-Jan 2027",
+           "Effective Lunar New Year booking cut-off",
+           "Ramadan stock"
+          ],
+          "src": [
+           "freightos"
+          ]
+         },
+         {
+          "cells": [
+           "January 2027",
+           "Egypt's December inflation; Yang Ming joins a Sokhna loop",
+           "The pound; Red Sea options"
+          ],
+          "src": [
+           "eam_mpc",
+           "cn_ym"
+          ]
+         },
+         {
+          "cells": [
+           "25 Jan 2027",
+           "USTR tariff hearings begin",
+           "Final US rates may follow"
+          ],
+          "src": [
+           "fr_301_cn"
+          ]
+         },
+         {
+          "cells": [
+           "28 Jan 2027",
+           "CBE Monetary Policy Committee",
+           "Rates and the pound"
+          ],
+          "src": [
+           "eam_mpc"
+          ]
+         },
+         {
+          "cells": [
+           "1 Feb 2027",
+           "EU CBAM certificate sales start",
+           "Carbon cost on EU steel"
+          ],
+          "src": [
+           "eam_22"
+          ]
+         },
+         {
+          "cells": [
+           "6–8 Feb 2027",
+           "Lunar New Year; Ramadan expected (moon sighting)",
+           "Blank sailings; demand"
+          ],
+          "src": [
+           "freightos",
+           "ls_triple"
+          ]
+         },
+         {
+          "cells": [
+           "After 6 Feb",
+           "Gemini's redesigned network phases in",
+           "Port Said, Damietta calls"
+          ],
+          "src": [
+           "maersk_gem"
+          ]
+         },
+         {
+          "cells": [
+           "Apr–May 2027",
+           "Premier Alliance's 2027 network",
+           "Damietta and Sokhna calls"
+          ],
+          "src": [
+           "cn_premier"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "kicker",
+        "text": "Glossary"
+       },
+       {
+        "k": "html",
+        "html": "<div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">FAK</b> · Freight All Kinds: a carrier's published base rate for general cargo, regardless of commodity.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">PSS</b> · Peak Season Surcharge: an add-on charged in busy periods.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">TEU / FEU</b> · Twenty- and forty-foot equivalent units: one 40ft box is two TEU.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">WCI / FBX</b> · Drewry World Container Index and Freightos Baltic Index: weekly spot-rate benchmarks.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">Blank sailing</b> · A scheduled sailing a carrier cancels, usually to match capacity to demand.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">War-risk premium</b> · Extra insurance for a voyage through a listed conflict area, usually a percentage of the ship's value.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">GOEIC register</b> · The list of foreign factories, brand owners and now licensees whose goods may be released for trade in Egypt.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">ACID</b> · Advance Cargo Information Declaration: Egypt's pre-registration number for imports, filed through Nafeza.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">MPC</b> · The Central Bank of Egypt's Monetary Policy Committee, which sets interest rates.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">CBAM</b> · The EU's Carbon Border Adjustment Mechanism: a carbon charge on imported steel, cement, aluminium and other goods.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">Default values</b> · Emissions figures the EU assumes when an importer does not declare a producer's actual emissions.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">JMIC / UKMTO</b> · Naval information centres that rate threats to Gulf and Red Sea shipping.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">PGSA</b> · Iran's Persian Gulf Strait Authority, which says it issues Hormuz transit permits.</div><div style=\"padding:1.5mm 0;border-bottom:.5pt solid #e3d8bd;font-size:7.9pt;line-height:1.4\"><b style=\"font:600 7.6pt IBM Plex Mono,monospace;color:#8a6514;letter-spacing:.06em\">CTPAT / IOR</b> · US customs' supply-chain security programme / the importer of record, legally responsible for an entry.</div>"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Sources",
+   "title": "Sources",
+   "label": "Every figure, footnoted",
+   "sources_page": true,
+   "split": 52,
+   "blocks": [
+    {
+     "k": "p",
+     "text": "We read every page below between 14 and 22 December 2026; earlier pages cited for rules and notices still in force are marked. Claims by parties to a conflict are attributed. *Why it matters* and *Rockit's read* are our analysis.",
+     "src": null,
+     "cls": ""
+    }
+   ]
+  }
+ ],
+ "back": {
+  "headline": "Rockit Transport Services & Logistics",
+  "deck": "A Cairo freight forwarder moving air, ocean and inland cargo for exporters, importers, manufacturers and project shippers.",
+  "columns": [
+   {
+    "h": "Services",
+    "items": [
+     "Air freight",
+     "Ocean freight: FCL and LCL",
+     "Inland freight: our own fleet",
+     "Customs clearance",
+     "Project logistics",
+     "Supply chain & warehousing"
+    ]
+   },
+   {
+    "h": "Offices",
+    "items": [
+     "Cairo (HQ)",
+     "Alexandria",
+     "Port Ain El Sokhna",
+     "Port Said",
+     "Damietta Port"
+    ]
+   },
+   {
+    "h": "Free tools",
+    "items": [
+     "Container tracking",
+     "Vessel schedules",
+     "Load calculator",
+     "Duties & taxes calculator",
+     "Chargeable weight"
+    ]
+   }
+  ],
+  "next": [
+   "Whether Iran enforces its 1 January rule on ships that call at Israel",
+   "The mid-January Asia–Med tariffs, and whether spot follows them",
+   "The court ruling on the US importer rule of 5 January",
+   "Egypt's December inflation and 2026 export figures"
+  ],
+  "cta_kicker": "Every Monday · rockit-transport.com/insights/categories/newsletter",
+  "cta": "Send us a lane at **inquiry@rockit.com.eg** and get an all-in quote that names every line."
+ }
+}
