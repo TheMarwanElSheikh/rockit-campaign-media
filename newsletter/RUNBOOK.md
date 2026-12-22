@@ -99,6 +99,8 @@ Brand: the builder uses only the owner's logo files (`rockit-logo`, always on a 
    - File it under the newsletter category: `categoryIds: ["23f3ec1c-cf6b-4d10-ad83-869b0e20376c"]` ("The Rockit Manifest", slug `newsletter`). Every issue then appears on the newsletter page, https://www.rockit-transport.com/insights/categories/newsletter.
    - Schedule it natively: `PATCH /blog/v3/draft-posts/{id}` with `action: "UPDATE_SCHEDULE"` and `scheduledPublishDate` = Monday 08:00:00Z (10:00 Cairo, EET). Read it back and confirm `status: SCHEDULED`.
    - Create the HTML email campaign draft (`POST /email-marketing/v1/campaigns`). Never publish it.
+     The email has no separate logo header above the cover image: the cover already carries the owner's logo, and two
+     read as a duplicate header (owner, 22 Dec 2026). `tools/edition_email.py` builds it this way; the logo stays in the footer.
 8. **Write `publish_plan.json`** with the exact Windsor params (same shape as Issue 001), commit and push.
 9. **Post the preview in the session:** the headline, the numbers, the cover image and what was removed in the audit. Say that it publishes Monday 10:00 unless the user replies "hold".
 
