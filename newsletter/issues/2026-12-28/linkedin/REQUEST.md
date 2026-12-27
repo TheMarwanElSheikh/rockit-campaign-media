@@ -18,6 +18,7 @@ The Rockit Manifest, Voyage 007. As container lines finish their return to the R
 | What | URL |
 |---|---|
 | Full 16-page PDF | https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_ca18fda1ddf647249c4a191bf80c67e4.pdf |
+| Full 16-page PDF (same file on the site domain, checked HTTP 200) | https://www.rockit-transport.com/_files/ugd/949f2c_ca18fda1ddf647249c4a191bf80c67e4.pdf |
 | Website post (scheduled for 28 Dec, 10:00 Cairo) | https://www.rockit-transport.com/post/rockit-manifest-007-suez-surcharges |
 | Article body (paste-ready HTML, jsDelivr at the SHA) | https://cdn.jsdelivr.net/gh/TheMarwanElSheikh/rockit-campaign-media@f2872123d9c2f0fa3326f888628cb76c21a3d55a/newsletter/issues/2026-12-28/linkedin/article_body.html |
 | Article body (raw GitHub; use this if jsDelivr refuses, as it has for this repo) | https://raw.githubusercontent.com/TheMarwanElSheikh/rockit-campaign-media/f2872123d9c2f0fa3326f888628cb76c21a3d55a/newsletter/issues/2026-12-28/linkedin/article_body.html |
