@@ -1,0 +1,119 @@
+{
+ "issue": "007",
+ "revision": 1,
+ "publish_at": "2026-12-28T08:00:00Z (Monday 10:00 Cairo)",
+ "note": "Staged on Sat 27 Dec 2026 in the runner session. Images are hosted on Wix (static.wixstatic.com); every file was checked HTTP 200 and byte-identical to the repo at commit 569c64a.",
+ "wix_site_id": "0e184a47-8d16-405a-9018-42d1181fadd1",
+ "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_ca18fda1ddf647249c4a191bf80c67e4.pdf",
+ "steps": [
+  {
+   "n": 1,
+   "channel": "website",
+   "action": "native Wix schedule (UPDATE_SCHEDULE), read back SCHEDULED",
+   "draft_post_id": "4784c0e1-c265-4b65-bfd6-b910db98f02e",
+   "scheduledPublishDate": "2026-12-28T08:00:00Z",
+   "url": "https://www.rockit-transport.com/post/rockit-manifest-007-suez-surcharges"
+  },
+  {
+   "n": 2,
+   "channel": "facebook",
+   "connector": "facebook_organic",
+   "account": "102089469414840",
+   "action": "create_photo_post",
+   "params": {
+    "image_url": "https://static.wixstatic.com/media/949f2c_793cbfd933d7412d98b94684c1207672~mv2.jpg",
+    "caption": "The Rockit Manifest · Voyage 007 · Full edition\n\nThe canal raises its price.\n\n✓ Suez: canal surcharges rise on 15 March 2027: container ships to 17% of transit dues, loaded tankers to 47% (Suez Canal Authority, via EnterpriseAM)\n✓ Asia–Med: the Freightos index rose 4% to $7,311/40ft, its high for the year; Drewry and Xeneta published nothing new\n✓ January: East Med tariffs of $8,100 (MSC) and $8,700 (CMA CGM) per 40ft start on 1 Jan and expire by 14 Jan\n✓ Red Sea and Gulf: Jazan port and a tanker at berth hit on 20 Dec; a record 13 ships attacked around Hormuz on 14–20 Dec\n✓ Egypt: the 2027–2030 programme targets 6.8% growth with no new taxes; a customs bill would license centres for transit goods\n\n16 pages, every figure sourced. Read it online or download the PDF:\nhttps://www.rockit-transport.com/post/rockit-manifest-007-suez-surcharges"
+   }
+  },
+  {
+   "n": 3,
+   "channel": "instagram",
+   "connector": "instagram",
+   "account": "17841456872839570",
+   "action": "create_story",
+   "note": "Stories, not a carousel (owner, 16 Dec 2026): one call per frame, in page order, image_url only.",
+   "frames": [
+    {
+     "frame": 1,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_0755a4bf12f0408bbd7f651a6d99fefe~mv2.jpg"
+     }
+    },
+    {
+     "frame": 2,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_bf38616155c04d3596895ba32be40c6a~mv2.jpg"
+     }
+    },
+    {
+     "frame": 3,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_0ef2614efa4c427c86b36ff15543628e~mv2.jpg"
+     }
+    },
+    {
+     "frame": 4,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_a3be60685b484247a78fa89b18151691~mv2.jpg"
+     }
+    },
+    {
+     "frame": 5,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_c54797f8ab88469590858ba4cf2933b2~mv2.jpg"
+     }
+    },
+    {
+     "frame": 6,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_5804056da9b942b791eccab04702222d~mv2.jpg"
+     }
+    },
+    {
+     "frame": 7,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_00398ff6ac9f4c6bb55b173963060d11~mv2.jpg"
+     }
+    },
+    {
+     "frame": 8,
+     "params": {
+      "image_url": "https://static.wixstatic.com/media/949f2c_6e73e5469dd14433992322e98299caeb~mv2.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "channel": "google_business",
+   "connector": "google_my_business",
+   "account": "locations/16077331135089168616",
+   "action": "create_local_post",
+   "note": "Matches the Facebook post (owner, 16 Dec 2026).",
+   "params": {
+    "summary": "The Rockit Manifest · Voyage 007 · Full edition\n\nThe canal raises its price.\n\n✓ Suez: canal surcharges rise on 15 March 2027: container ships to 17% of transit dues, loaded tankers to 47% (Suez Canal Authority, via EnterpriseAM)\n✓ Asia–Med: the Freightos index rose 4% to $7,311/40ft, its high for the year; Drewry and Xeneta published nothing new\n✓ January: East Med tariffs of $8,100 (MSC) and $8,700 (CMA CGM) per 40ft start on 1 Jan and expire by 14 Jan\n✓ Red Sea and Gulf: Jazan port and a tanker at berth hit on 20 Dec; a record 13 ships attacked around Hormuz on 14–20 Dec\n✓ Egypt: the 2027–2030 programme targets 6.8% growth with no new taxes; a customs bill would license centres for transit goods\n\n16 pages, every figure sourced. Tap Learn more to read it online or download the PDF.",
+    "photo_url": "https://static.wixstatic.com/media/949f2c_793cbfd933d7412d98b94684c1207672~mv2.jpg",
+    "cta_type": "LEARN_MORE",
+    "cta_url": "https://www.rockit-transport.com/post/rockit-manifest-007-suez-surcharges"
+   }
+  }
+ ],
+ "linkedin": "No ordinary LinkedIn image post (owner, 23 Nov 2026). The edition goes out as the LinkedIn newsletter edition from the owner's Mac session, from linkedin/REQUEST.md.",
+ "email": {
+  "wix_campaign_id": "09b1de49-aeeb-4526-bc46-953e73de567f",
+  "status": "DRAFT — not sent (owner sends manually)",
+  "subject": "The canal raises its price. | The Rockit Manifest 007"
+ },
+ "carriers": {
+  "ricos": "949f2c_70f3354a97b140dd9a7d686d5c8ab200~mv2.png",
+  "email": "949f2c_621e1fc9fc024c0ea8188ca51c416847~mv2.png"
+ },
+ "rules": [
+  "Step 1 must be live before 2-4.",
+  "If the owner replied 'hold' since staging, post nothing and report.",
+  "Check each channel's last 3 days and Windsor's action history before posting; skip a channel that already carries Voyage 007.",
+  "A 4xx on any step: do not retry with altered content; report it.",
+  "A timeout: check the channel and the action history before any retry; never repost a story frame.",
+  "Do not send the email campaign."
+ ]
+}
