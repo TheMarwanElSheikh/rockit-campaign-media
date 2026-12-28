@@ -1,75 +1,65 @@
 {
  "issue": "007",
- "released": "2026-12-28 (Monday), on the owner's 'go' at 09:55 Cairo",
- "note": "The main session ran the checks and wrote this log. It made none of the three social posts: when its duplicate check ran (08:11-08:14Z) Facebook, the 8 Instagram stories and the Google Business post were already live, with the publish_plan.json text. They do not appear in Windsor's action history, and the runner session was idle, so they were published by another route. Nothing was posted a second time.",
+ "published": "2026-12-28 (Monday), DSH runner session (schedule-efb8a40f-b714-4d14-a335-726845930152); Wix native schedule fired at 08:00:10Z",
+ "hold_check": "no 'hold' or objection from the owner since staging (none in this session)",
  "checks": {
-  "media": "27 Wix media files (PDF, 4:3 cover, 8 charts, timeline, 8 slides, 8 story frames) return HTTP 200 and are byte-identical to the repository files",
-  "edition": "render_edition.js: 16 pages, no overflow, fonts OK",
-  "logo": "slide_01 and story_01 viewed: the owner's logo on white paper, cream surround, gold gradient bar; no dark panel",
-  "duplicates": "Wix: one Voyage 007 post, no other 007 draft. Windsor get_data 25-28 Dec and get_action_history read for Facebook, Instagram (feed and stories) and Google Business before any post"
+  "logo_gate": "passed: brand/rockit-logo.svg and brand/rockit-logo.png present; staged PDF cover/back page/footers, web cover, slides, story frames and email header/footer use the owner's logo on light surfaces; no dark panel behind the logo",
+  "media": "30 Wix media files matching -007 (PDF, 4:3 cover, charts, timeline, share, 8 slides, 8 story frames, carriers) read READY; 29 static.wixstatic URLs returned HTTP 200 via the Wix API; the PDF returned HTTP 200 via curl (2,174,442 bytes, application/octet-stream)",
+  "duplicates": "before publishing: no Voyage 007 on Facebook, Instagram or Google Business (Windsor get_data 25-28 Dec showed only the 25 and 26 Dec Christmas posts); Windsor get_action_history empty; the Wix post existed only as the native schedule that went live at 08:00:10Z"
  },
  "results": [
   {
    "channel": "website",
-   "status": "published natively by the Wix schedule",
+   "status": "published (native Wix schedule)",
    "post_id": "4784c0e1-c265-4b65-bfd6-b910db98f02e",
    "firstPublishedDate": "2026-12-28T08:00:10.233Z",
    "url": "https://www.rockit-transport.com/post/rockit-manifest-007-suez-surcharges",
    "pdf": "https://0e184a47-8d16-405a-9018-42d1181fadd1.usrfiles.com/ugd/949f2c_ca18fda1ddf647249c4a191bf80c67e4.pdf",
-   "site_check": "Chromium 08:15Z: the newsletter page shows Voyage 007 and 'The canal raises its price.' ahead of 006 on desktop (1366px), phone (iPhone 13) and Arabic (/ar), no broken images. The post renders (200) with the PDF link. Only image not loaded: one on images-wixmp (the blog writer avatar host), which this session's network does not allow, as in earlier weeks."
+   "site_check": "Chromium 08:06-08:07Z: https://www.rockit-transport.com/insights/categories/newsletter at desktop 1324px and phone 390px shows the 'NEW THIS WEEK' card: 'The Rockit Manifest', 'VOYAGE 007', 'December 28, 2026', 'The Canal Raises Its Price.', and the archive lists 'VOYAGE 007 · DECEMBER 28, 2026' first, ahead of 006. French /fr/insights/categories/newsletter shows 'NOUVEAU CETTE SEMAINE', 'NUMÉRO 007', '28 décembre 2026' and the same headline, with 'NUMÉRO 007 · 28 DÉCEMBRE 2026' first in the archive ahead of 006 (issues are in English, as the French page notes). The post URL renders HTTP 200 at 1324px: H1 'The Canal Raises Its Price.', 'The Rockit Manifest 007 · Full Edition', cover plus 15 images, 0 broken, a 'Download The Full 16-Page Edition (PDF)' link, and the full article sections (The Briefing, Ocean Freight, Suez, Red Sea & Hormuz). All four renders: HTTP 200, 0 page errors, 0 broken images. Template note: this week's newsletter page has no literal 'This week's issue' heading (the template uses the 'NEW THIS WEEK' card, the Read Voyage 007 link and the archive); verified by those, and the new issue is first in the archive."
   },
   {
    "channel": "facebook",
-   "status": "published (found live; not posted by the main session)",
+   "status": "published",
    "post_id": "102089469414840_1167680009521781",
-   "created": "2026-12-28T08:10:38Z",
-   "caption": "matches publish_plan.json"
+   "photo_id": "1167679969521785",
+   "published_at": "2026-12-28T08:10:42Z",
+   "permalink": "https://www.facebook.com/102089469414840/posts/1167680009521781/",
+   "note": "created with the exact plan params (slide_01 + full caption). Windsor get_data read-back immediately after still returned cached rows (cache_age ~344s; Trial plan cannot force refresh); publication confirmed by the create_photo_post result and get_action_history (succeeded true)"
   },
   {
    "channel": "instagram_stories",
-   "status": "published, 8 stories live (found live; not posted by the main session); frame order not checked image by image",
-   "stories": [
-    {
-     "id": "18137328871794295",
-     "created": "2026-12-28T08:11:01Z"
-    },
-    {
-     "id": "18146578801712990",
-     "created": "2026-12-28T08:11:19Z"
-    },
-    {
-     "id": "18114743405255647",
-     "created": "2026-12-28T08:11:40Z"
-    },
-    {
-     "id": "18112758965215717",
-     "created": "2026-12-28T08:11:58Z"
-    },
-    {
-     "id": "17985229035148337",
-     "created": "2026-12-28T08:12:18Z"
-    },
-    {
-     "id": "18139780027662889",
-     "created": "2026-12-28T08:12:40Z"
-    },
-    {
-     "id": "17999387118096590",
-     "created": "2026-12-28T08:13:22Z"
-    },
-    {
-     "id": "18516958684096337",
-     "created": "2026-12-28T08:13:41Z"
-    }
+   "status": "published, 8 frames in page order (stories, not a carousel: owner, 16 Dec 2026)",
+   "media_ids": [
+    "18137328871794295",
+    "18146578801712990",
+    "18114743405255647",
+    "18112758965215717",
+    "17985229035148337",
+    "18139780027662889",
+    "17999387118096590",
+    "18516958684096337"
    ],
-   "note": "The API cannot add stories to a highlight: the owner adds them to the 'Newsletter' highlight in the Instagram app within 24 hours."
+   "permalinks": [
+    "https://www.instagram.com/stories/rockit_logistics/4061977299644885227",
+    "https://www.instagram.com/stories/rockit_logistics/4061977476602958671",
+    "https://www.instagram.com/stories/rockit_logistics/4061977619695445741",
+    "https://www.instagram.com/stories/rockit_logistics/4061977802298918990",
+    "https://www.instagram.com/stories/rockit_logistics/4061977952798687310",
+    "https://www.instagram.com/stories/rockit_logistics/4061978158227598144",
+    "https://www.instagram.com/stories/rockit_logistics/4061978509181809595",
+    "https://www.instagram.com/stories/rockit_logistics/4061978665973262412"
+   ],
+   "published_at": "2026-12-28T08:11:01Z to 08:13:41Z",
+   "note": "one create_story call per frame, image_url only, no caption; Windsor get_data 28 Dec read back all 8 stories with no doubles. The API cannot add stories to a highlight: the owner adds them to the 'Newsletter' highlight in the Instagram app within 24 hours."
   },
   {
    "channel": "google_business",
-   "status": "published, state LIVE (found live; not posted by the main session)",
-   "created": "2026-12-28T08:13:53Z",
-   "url": "https://local.google.com/place?id=16153187012028540719&use=posts&lpsid=CAIQACoeChxtc3BfaDp4ckR0UWFoQTZXRE9TZnBxMnhERDFR",
-   "summary": "matches publish_plan.json"
+   "status": "published (LIVE on read-back)",
+   "post_name": "accounts/104945382544311125577/locations/16077331135089168616/localPosts/3215324028397292479",
+   "post_create_time": "2026-12-28T08:13:53.503912811Z",
+   "search_url": "https://local.google.com/place?id=16153187012028540719&use=posts&lpsid=CAIQACoeChxtc3BfaDp4ckR0UWFoQTZXRE9TZnBxMnhERDFR",
+   "format": "matches the Facebook post: slide_01 photo_url, 793-char summary = Facebook caption without the URL line, 'Tap Learn more to read it online or download the PDF.', cta_type LEARN_MORE, cta_url the article URL (owner, 16 Dec 2026)",
+   "note": "state PROCESSING when submitted; Windsor get_data 28 Dec read post_state LIVE"
   },
   {
    "channel": "linkedin",
@@ -77,12 +67,15 @@
   },
   {
    "channel": "linkedin_newsletter",
-   "status": "prepared, not published: linkedin/REQUEST.md and article_body.html ready, every link in REQUEST.md returns 200 (linkedin.com itself is not reachable from this session); request sent to the owner's Mac session"
+   "status": "prepared, not published: linkedin/REQUEST.md and article_body.html are ready for the owner's Mac session",
+   "checks": "every one of the 15 URLs in REQUEST.md returned HTTP 200 on 28 Dec 10:14 Cairo (Wix media, both GitHub copies of article_body.html at f287212, article URL, PDF, newsletter page)",
+   "note": "published by the owner's scheduled task in the 'Marketing - LinkedIn campaign (fork)' session on their Mac at 11:00 Cairo; the owner keeps that session open and confirms there"
   },
   {
    "channel": "email",
    "status": "DRAFT, not sent",
-   "wix_campaign_id": "09b1de49-aeeb-4526-bc46-953e73de567f"
+   "wix_campaign_id": "09b1de49-aeeb-4526-bc46-953e73de567f",
+   "note": "Wix Campaign API GET at 10:15 Cairo: visibilityStatus DRAFT, distributionStatus NOT_STARTED, no dateScheduled and no datePublished; the owner sends it manually"
   }
  ]
 }
