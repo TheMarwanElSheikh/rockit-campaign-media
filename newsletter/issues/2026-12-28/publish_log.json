@@ -67,9 +67,10 @@
   },
   {
    "channel": "linkedin_newsletter",
-   "status": "prepared, not published: linkedin/REQUEST.md and article_body.html are ready for the owner's Mac session",
-   "checks": "every one of the 15 URLs in REQUEST.md returned HTTP 200 on 28 Dec 10:14 Cairo (Wix media, both GitHub copies of article_body.html at f287212, article URL, PDF, newsletter page)",
-   "note": "published by the owner's scheduled task in the 'Marketing - LinkedIn campaign (fork)' session on their Mac at 11:00 Cairo; the owner keeps that session open and confirms there"
+   "status": "published",
+   "url": "https://www.linkedin.com/pulse/canal-raises-its-price-rockit-transport-services-noyye/",
+   "published": "2026-12-28, the owner's Mac session; the owner said to publish 006 first, then 007",
+   "detail": "Edition 7 of The Rockit Manifest from the RTSL page. Body = article_body.html without the duplicate headline, text identical to the source; 9 charts in page order with their titles as alt text; cover 1920x1080 from the Wix 1200x900 jpg on white with the gold bar stretched full width; intro text from REQUEST.md. Live page: 59 subheadings, 230 list items, 9 chart images. Share prompt closed without sharing. No email sent."
   },
   {
    "channel": "email",
